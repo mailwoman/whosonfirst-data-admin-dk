@@ -9,6 +9,19 @@
     "geom:bbox":"11.42268,55.76649,11.42268,55.76649",
     "geom:latitude":55.76649,
     "geom:longitude":11.42268,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"306",
+    "gn:asciiname":"Snavhuse",
+    "gn:country_code":"DK",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353891,
+    "gn:latitude":55.76649,
+    "gn:longitude":11.42268,
+    "gn:modification_date":"2025-06-02",
+    "gn:name":"Snavhuse",
+    "gn:timezone":"Europe/Copenhagen",
     "iso:country":"DK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1394014017 (Odsherred), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353891: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353891"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895016426,
-    "wof:lastmodified":1795735138,
+    "wof:lastmodified":1795932449,
     "wof:name":"Snavhuse",
     "wof:parent_id":1394014017,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"12.01083,55.1507,12.01083,55.1507",
     "geom:latitude":55.1507,
     "geom:longitude":12.01083,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"370",
+    "gn:asciiname":"Bredeshave",
+    "gn:country_code":"DK",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2623499,
+    "gn:latitude":55.1507,
+    "gn:longitude":12.01083,
+    "gn:modification_date":"2025-07-07",
+    "gn:name":"Bredeshave",
+    "gn:timezone":"Europe/Copenhagen",
     "iso:country":"DK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1394013979 (Naestved), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2623499: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2623499"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895016414,
-    "wof:lastmodified":1795735138,
+    "wof:lastmodified":1795932449,
     "wof:name":"Bredeshave",
     "wof:parent_id":1394013979,
     "wof:placetype":"locality",

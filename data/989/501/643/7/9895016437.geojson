@@ -9,6 +9,19 @@
     "geom:bbox":"9.91763,54.96056,9.91763,54.96056",
     "geom:latitude":54.96056,
     "geom:longitude":9.91763,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"540",
+    "gn:asciiname":"Skakkenborg",
+    "gn:country_code":"DK",
+    "gn:dem":30,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405949,
+    "gn:latitude":54.96056,
+    "gn:longitude":9.91763,
+    "gn:modification_date":"2025-07-14",
+    "gn:name":"Skakkenborg",
+    "gn:timezone":"Europe/Copenhagen",
     "iso:country":"DK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1394014049 (Sonderborg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405949: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405949"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895016437,
-    "wof:lastmodified":1795735138,
+    "wof:lastmodified":1795932449,
     "wof:name":"Skakkenborg",
     "wof:parent_id":1394014049,
     "wof:placetype":"locality",

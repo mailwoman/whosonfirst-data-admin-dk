@@ -9,6 +9,19 @@
     "geom:bbox":"11.42611,55.22439,11.42611,55.22439",
     "geom:latitude":55.22439,
     "geom:longitude":11.42611,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"330",
+    "gn:asciiname":"Snedinge",
+    "gn:country_code":"DK",
+    "gn:dem":3,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405609,
+    "gn:latitude":55.22439,
+    "gn:longitude":11.42611,
+    "gn:modification_date":"2025-06-30",
+    "gn:name":"Snedinge",
+    "gn:timezone":"Europe/Copenhagen",
     "iso:country":"DK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1394013981 (Slagelse), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405609: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405609"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895016433,
-    "wof:lastmodified":1795735138,
+    "wof:lastmodified":1795932449,
     "wof:name":"Snedinge",
     "wof:parent_id":1394013981,
     "wof:placetype":"locality",

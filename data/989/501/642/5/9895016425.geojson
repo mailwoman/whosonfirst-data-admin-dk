@@ -9,6 +9,19 @@
     "geom:bbox":"11.54592,55.8821,11.54592,55.8821",
     "geom:latitude":55.8821,
     "geom:longitude":11.54592,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"306",
+    "gn:asciiname":"Ellinge Lyng",
+    "gn:country_code":"DK",
+    "gn:dem":4,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353882,
+    "gn:latitude":55.8821,
+    "gn:longitude":11.54592,
+    "gn:modification_date":"2025-06-02",
+    "gn:name":"Ellinge Lyng",
+    "gn:timezone":"Europe/Copenhagen",
     "iso:country":"DK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1394014017 (Odsherred), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353882: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353882"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895016425,
-    "wof:lastmodified":1795735138,
+    "wof:lastmodified":1795932449,
     "wof:name":"Ellinge Lyng",
     "wof:parent_id":1394014017,
     "wof:placetype":"locality",

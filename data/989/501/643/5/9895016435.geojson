@@ -9,6 +9,19 @@
     "geom:bbox":"8.96762,55.19634,8.96762,55.19634",
     "geom:latitude":55.19634,
     "geom:longitude":8.96762,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"550",
+    "gn:asciiname":"Lindet",
+    "gn:country_code":"DK",
+    "gn:dem":30,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405783,
+    "gn:latitude":55.19634,
+    "gn:longitude":8.96762,
+    "gn:modification_date":"2025-07-07",
+    "gn:name":"Lindet",
+    "gn:timezone":"Europe/Copenhagen",
     "iso:country":"DK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1394014091 (Tonder), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405783: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405783"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895016435,
-    "wof:lastmodified":1795735138,
+    "wof:lastmodified":1795932449,
     "wof:name":"Lindet",
     "wof:parent_id":1394014091,
     "wof:placetype":"locality",

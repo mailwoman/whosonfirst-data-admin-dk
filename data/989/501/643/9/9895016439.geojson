@@ -9,6 +9,19 @@
     "geom:bbox":"9.77673,54.94642,9.77673,54.94642",
     "geom:latitude":54.94642,
     "geom:longitude":9.77673,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"540",
+    "gn:asciiname":"Hestehave",
+    "gn:country_code":"DK",
+    "gn:dem":17,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405951,
+    "gn:latitude":54.94642,
+    "gn:longitude":9.77673,
+    "gn:modification_date":"2025-07-14",
+    "gn:name":"Hestehave",
+    "gn:timezone":"Europe/Copenhagen",
     "iso:country":"DK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1394014049 (Sonderborg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405951: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405951"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895016439,
-    "wof:lastmodified":1795735138,
+    "wof:lastmodified":1795932449,
     "wof:name":"Hestehave",
     "wof:parent_id":1394014049,
     "wof:placetype":"locality",

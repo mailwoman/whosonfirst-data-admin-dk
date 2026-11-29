@@ -9,6 +9,19 @@
     "geom:bbox":"9.60852,55.3818,9.60852,55.3818",
     "geom:latitude":55.3818,
     "geom:longitude":9.60852,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"621",
+    "gn:asciiname":"Vargarde",
+    "gn:country_code":"DK",
+    "gn:dem":23,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":2610722,
+    "gn:latitude":55.3818,
+    "gn:longitude":9.60852,
+    "gn:modification_date":"2020-06-10",
+    "gn:name":"Varg\u00e5rde",
+    "gn:timezone":"Europe/Copenhagen",
     "iso:country":"DK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1394014045 (Kolding), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2610722: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2610722"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895016411,
-    "wof:lastmodified":1795735138,
+    "wof:lastmodified":1795932449,
     "wof:name":"Varg\u00e5rde",
     "wof:parent_id":1394014045,
     "wof:placetype":"locality",

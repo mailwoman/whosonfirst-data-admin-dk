@@ -9,6 +9,19 @@
     "geom:bbox":"9.82551,56.22627,9.82551,56.22627",
     "geom:latitude":56.22627,
     "geom:longitude":9.82551,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"710",
+    "gn:asciiname":"Sporup",
+    "gn:country_code":"DK",
+    "gn:dem":67,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703926,
+    "gn:latitude":56.22627,
+    "gn:longitude":9.82551,
+    "gn:modification_date":"2017-10-18",
+    "gn:name":"Sporup",
+    "gn:timezone":"Europe/Copenhagen",
     "iso:country":"DK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297745 (Favrskov), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703926: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703926"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895016415,
-    "wof:lastmodified":1795735138,
+    "wof:lastmodified":1795932449,
     "wof:name":"Sporup",
     "wof:parent_id":1159297745,
     "wof:placetype":"locality",
