@@ -9,6 +9,19 @@
     "geom:bbox":"11.21159,54.93292,11.21159,54.93292",
     "geom:latitude":54.93292,
     "geom:longitude":11.21159,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"360",
+    "gn:asciiname":"Landsbyklyngen NordVestLolland",
+    "gn:country_code":"DK",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12156369,
+    "gn:latitude":54.93292,
+    "gn:longitude":11.21159,
+    "gn:modification_date":"2020-04-19",
+    "gn:name":"Landsbyklyngen NordVestLolland",
+    "gn:timezone":"Europe/Copenhagen",
     "iso:country":"DK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1394013983 (Lolland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12156369: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12156369"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895016418,
-    "wof:lastmodified":1795735138,
+    "wof:lastmodified":1795932449,
     "wof:name":"Landsbyklyngen NordVestLolland",
     "wof:parent_id":1394013983,
     "wof:placetype":"locality",

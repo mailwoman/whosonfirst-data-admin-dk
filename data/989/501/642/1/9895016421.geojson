@@ -9,6 +9,19 @@
     "geom:bbox":"9.97859,57.02922,9.97859,57.02922",
     "geom:latitude":57.02922,
     "geom:longitude":9.97859,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"851",
+    "gn:asciiname":"C. W. Obel Kollegiet",
+    "gn:country_code":"DK",
+    "gn:dem":37,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12749808,
+    "gn:latitude":57.02922,
+    "gn:longitude":9.97859,
+    "gn:modification_date":"2024-03-14",
+    "gn:name":"C. W. Obel Kollegiet",
+    "gn:timezone":"Europe/Copenhagen",
     "iso:country":"DK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297743 (Aalborg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12749808: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12749808"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895016421,
-    "wof:lastmodified":1795735138,
+    "wof:lastmodified":1795932449,
     "wof:name":"C. W. Obel Kollegiet",
     "wof:parent_id":1159297743,
     "wof:placetype":"locality",

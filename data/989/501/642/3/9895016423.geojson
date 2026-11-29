@@ -9,6 +9,19 @@
     "geom:bbox":"11.31131,55.46382,11.31131,55.46382",
     "geom:latitude":55.46382,
     "geom:longitude":11.31131,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"330",
+    "gn:asciiname":"Blaesinge",
+    "gn:country_code":"DK",
+    "gn:dem":45,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13353880,
+    "gn:latitude":55.46382,
+    "gn:longitude":11.31131,
+    "gn:modification_date":"2025-06-02",
+    "gn:name":"Bl\u00e6singe",
+    "gn:timezone":"Europe/Copenhagen",
     "iso:country":"DK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1394013981 (Slagelse), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353880: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353880"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895016423,
-    "wof:lastmodified":1795735138,
+    "wof:lastmodified":1795932449,
     "wof:name":"Bl\u00e6singe",
     "wof:parent_id":1394013981,
     "wof:placetype":"locality",

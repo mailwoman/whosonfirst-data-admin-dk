@@ -9,6 +9,19 @@
     "geom:bbox":"11.68817,55.75058,11.68817,55.75058",
     "geom:latitude":55.75058,
     "geom:longitude":11.68817,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"316",
+    "gn:asciiname":"Uglerup Huse",
+    "gn:country_code":"DK",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405591,
+    "gn:latitude":55.75058,
+    "gn:longitude":11.68817,
+    "gn:modification_date":"2025-06-30",
+    "gn:name":"Uglerup Huse",
+    "gn:timezone":"Europe/Copenhagen",
     "iso:country":"DK",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1159297717 (Holbaek), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405591: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405591"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895016429,
-    "wof:lastmodified":1795735138,
+    "wof:lastmodified":1795932449,
     "wof:name":"Uglerup Huse",
     "wof:parent_id":1159297717,
     "wof:placetype":"locality",
