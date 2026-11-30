@@ -27,6 +27,12 @@
     "lbl:bbox":"12.32045,56.08234,12.36045,56.12234",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8738940358170: \"1e367288-bb00-4ed2-84f5-47c25e7dbe45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2623475
+        "gn:id":2623475,
+        "ovtr:id":"1e367288-bb00-4ed2-84f5-47c25e7dbe45"
     },
     "wof:country":"DK",
     "wof:geomhash":"69cef69229c614512810b8be2a8ff1c8",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1277038579,
-    "wof:lastmodified":1566721651,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bregnerod",
     "wof:parent_id":1394014111,
     "wof:placetype":"locality",

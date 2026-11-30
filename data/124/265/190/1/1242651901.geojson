@@ -27,6 +27,12 @@
     "lbl:bbox":"11.80979,55.0548,11.84979,55.0948",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8325794969781: \"f598ac43-51af-4c9f-b9f1-972f2f2607f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2621802
+        "gn:id":2621802,
+        "ovtr:id":"f598ac43-51af-4c9f-b9f1-972f2f2607f0"
     },
     "wof:country":"DK",
     "wof:geomhash":"bfee9ab3d744a77a979a650efad0c212",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242651901,
-    "wof:lastmodified":1566722291,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fuglebaekshuse",
     "wof:parent_id":1394013993,
     "wof:placetype":"locality",

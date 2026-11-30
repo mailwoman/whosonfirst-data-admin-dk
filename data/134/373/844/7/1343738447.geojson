@@ -27,6 +27,12 @@
     "lbl:bbox":"12.40265,55.92499,12.44265,55.96499",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8100357368539: \"4c703fd8-254e-4c91-9260-10b3d2f10075\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2617439
+        "gn:id":2617439,
+        "ovtr:id":"4c703fd8-254e-4c91-9260-10b3d2f10075"
     },
     "wof:country":"DK",
     "wof:geomhash":"3b307a2dcb43d82138616fb2f1508733",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343738447,
-    "wof:lastmodified":1566721543,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lonholt",
     "wof:parent_id":1394014147,
     "wof:placetype":"locality",

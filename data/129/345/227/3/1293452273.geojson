@@ -27,6 +27,12 @@
     "lbl:bbox":"10.17616,57.50699,10.21616,57.54699",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8386062784707: \"70dd1431-861e-492a-ace9-67c7672ae6ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613109
+        "gn:id":2613109,
+        "ovtr:id":"70dd1431-861e-492a-ace9-67c7672ae6ee"
     },
     "wof:country":"DK",
     "wof:geomhash":"720ed879822c96a89c3dba9b25fc9960",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293452273,
-    "wof:lastmodified":1566721611,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sonder Bindslev",
     "wof:parent_id":1394014153,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"8.47002,56.82875,8.51002,56.86875",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8346712800178: \"649fa85a-efd4-49cf-8eee-bed6ca3fe62a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2619863
+        "gn:id":2619863,
+        "ovtr:id":"649fa85a-efd4-49cf-8eee-bed6ca3fe62a"
     },
     "wof:country":"DK",
     "wof:geomhash":"65f27a41fb597f944b5ae0d9d9a11976",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242740415,
-    "wof:lastmodified":1566722254,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hordum",
     "wof:parent_id":1394014009,
     "wof:placetype":"locality",

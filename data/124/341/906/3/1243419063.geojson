@@ -27,6 +27,12 @@
     "lbl:bbox":"11.67733,54.78353,11.71733,54.82353",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8464670645524: \"24abf414-a3dc-4a1e-860d-77f3349c8a76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616268
+        "gn:id":2616268,
+        "ovtr:id":"24abf414-a3dc-4a1e-860d-77f3349c8a76"
     },
     "wof:country":"DK",
     "wof:geomhash":"7b27a675935deceb8c90f9b994aa708b",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243419063,
-    "wof:lastmodified":1566722264,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norre Radsted",
     "wof:parent_id":1159297737,
     "wof:placetype":"locality",

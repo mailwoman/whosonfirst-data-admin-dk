@@ -27,6 +27,12 @@
     "lbl:bbox":"10.2955,56.39181,10.3355,56.43181",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8200032036336: \"c5f8b1e0-6970-4002-86e2-e24e6320552a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615615
+        "gn:id":2615615,
+        "ovtr:id":"c5f8b1e0-6970-4002-86e2-e24e6320552a"
     },
     "wof:country":"DK",
     "wof:geomhash":"062bf27f9443ac5c75f7986270801159",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209891907,
-    "wof:lastmodified":1566721708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oster Alling",
     "wof:parent_id":1394014011,
     "wof:placetype":"locality",

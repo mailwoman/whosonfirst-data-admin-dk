@@ -27,6 +27,12 @@
     "lbl:bbox":"10.40665,57.46005,10.44665,57.50005",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8199058700079: \"b0833aa1-96d5-4c5d-bafa-998b0948c825\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615539
+        "gn:id":2615539,
+        "ovtr:id":"b0833aa1-96d5-4c5d-bafa-998b0948c825"
     },
     "wof:country":"DK",
     "wof:geomhash":"4d725518d8748a0bcfc3fe3c0313641b",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1309768639,
-    "wof:lastmodified":1566722020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oster Holmen",
     "wof:parent_id":1394014001,
     "wof:placetype":"locality",

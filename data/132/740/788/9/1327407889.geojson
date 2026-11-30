@@ -27,6 +27,12 @@
     "lbl:bbox":"10.05462,55.26096,10.09462,55.30096",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8060006431360: \"d465a6eb-210e-4190-b100-e1ac655a96ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2622875
+        "gn:id":2622875,
+        "ovtr:id":"d465a6eb-210e-4190-b100-e1ac655a96ed"
     },
     "wof:country":"DK",
     "wof:geomhash":"79436cf1c9f231bfa474a21bc7dcace3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327407889,
-    "wof:lastmodified":1566721482,
+    "wof:lastmodified":1796066469,
     "wof:name":"Daerup",
     "wof:parent_id":1394014071,
     "wof:placetype":"locality",

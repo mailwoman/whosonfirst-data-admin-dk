@@ -27,6 +27,12 @@
     "lbl:bbox":"9.92648,54.84798,9.96648,54.88798",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8574721221684: \"4a0e7f1f-b2e8-4b77-9aa6-719e55f88dbe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611237
+        "gn:id":2611237,
+        "ovtr:id":"4a0e7f1f-b2e8-4b77-9aa6-719e55f88dbe"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226201349,
-    "wof:lastmodified":1706239502,
+    "wof:lastmodified":1796066469,
     "wof:name":"Traenge",
     "wof:parent_id":1394014049,
     "wof:placetype":"locality",

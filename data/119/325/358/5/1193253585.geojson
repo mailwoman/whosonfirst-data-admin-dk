@@ -27,6 +27,12 @@
     "lbl:bbox":"9.63655,56.82115,9.67655,56.86115",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8057747006243: \"a922573f-037d-4a05-bd74-f5c5a6037aa2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611236
+        "gn:id":2611236,
+        "ovtr:id":"a922573f-037d-4a05-bd74-f5c5a6037aa2"
     },
     "wof:country":"DK",
     "wof:geomhash":"934344333ae9ce42066c13000f0dc88d",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1193253585,
-    "wof:lastmodified":1566721719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Traengstrup",
     "wof:parent_id":1394014079,
     "wof:placetype":"locality",

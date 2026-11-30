@@ -27,6 +27,12 @@
     "lbl:bbox":"11.35356,55.44157,11.39356,55.48157",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8098871409125: \"00b24e2f-3093-4ba4-b8f7-9ffa843a3d1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612937
+        "gn:id":2612937,
+        "ovtr:id":"00b24e2f-3093-4ba4-b8f7-9ffa843a3d1e"
     },
     "wof:country":"DK",
     "wof:geomhash":"cc8ddeee2d3b0934bfde94c82ad2b3ba",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326591709,
-    "wof:lastmodified":1566721478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sonderupnorre",
     "wof:parent_id":1394013981,
     "wof:placetype":"locality",

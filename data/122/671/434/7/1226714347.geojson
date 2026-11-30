@@ -27,6 +27,12 @@
     "lbl:bbox":"9.30505,55.43582,9.34505,55.47582",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8549605779307: \"83cf1c46-6afc-4d5e-8a5d-289bd91bc189\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2618775
+        "gn:id":2618775,
+        "ovtr:id":"83cf1c46-6afc-4d5e-8a5d-289bd91bc189"
     },
     "wof:country":"DK",
     "wof:geomhash":"dd021c642bc3a984a89c3df646d1ecaf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226714347,
-    "wof:lastmodified":1566722356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klebaek",
     "wof:parent_id":1394014045,
     "wof:placetype":"locality",

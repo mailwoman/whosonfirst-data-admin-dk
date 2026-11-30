@@ -27,6 +27,12 @@
     "lbl:bbox":"10.19795,56.56384,10.23795,56.60384",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8713451825336: \"7d08ed2c-fa29-44a0-95e4-2dd1af8d468d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611482
+        "gn:id":2611482,
+        "ovtr:id":"7d08ed2c-fa29-44a0-95e4-2dd1af8d468d"
     },
     "wof:country":"DK",
     "wof:geomhash":"f6bb1c0d0bbc7fe9e181ed15f1436dbf",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259946131,
-    "wof:lastmodified":1566722314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Torring",
     "wof:parent_id":1394013975,
     "wof:placetype":"locality",

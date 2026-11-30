@@ -27,6 +27,12 @@
     "lbl:bbox":"11.41229,55.58014,11.45229,55.62014",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8308552576519: \"6d49ffb6-fe54-4e52-9ecd-f8505d9b3910\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2623362
+        "gn:id":2623362,
+        "ovtr:id":"6d49ffb6-fe54-4e52-9ecd-f8505d9b3910"
     },
     "wof:country":"DK",
     "wof:geomhash":"eb154b9c3004cec8c18513bd741988a0",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1327004359,
-    "wof:lastmodified":1566721468,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brokob",
     "wof:parent_id":1159297717,
     "wof:placetype":"locality",

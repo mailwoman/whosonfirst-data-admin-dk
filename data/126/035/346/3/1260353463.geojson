@@ -27,6 +27,12 @@
     "lbl:bbox":"8.99814,55.72101,9.03814,55.76101",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8941160264000: \"b353939b-d627-41fe-a420-ab509cffad3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2617410
+        "gn:id":2617410,
+        "ovtr:id":"b353939b-d627-41fe-a420-ab509cffad3c"
     },
     "wof:country":"DK",
     "wof:geomhash":"c70411c52123d78fd2958eb6bfb1c2b2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260353463,
-    "wof:lastmodified":1566721741,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lovlund",
     "wof:parent_id":1394014133,
     "wof:placetype":"locality",

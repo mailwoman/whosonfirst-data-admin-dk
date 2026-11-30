@@ -27,6 +27,12 @@
     "lbl:bbox":"10.02901,55.27232,10.06901,55.31232",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8173931346876: \"5b6cb60a-3858-4b7c-b996-863d578d5bd4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613135
+        "gn:id":2613135,
+        "ovtr:id":"5b6cb60a-3858-4b7c-b996-863d578d5bd4"
     },
     "wof:country":"DK",
     "wof:geomhash":"3ac530ee8c1ac4e1ce015ee2f620e213",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327292733,
-    "wof:lastmodified":1566721502,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sollested",
     "wof:parent_id":1394014071,
     "wof:placetype":"locality",

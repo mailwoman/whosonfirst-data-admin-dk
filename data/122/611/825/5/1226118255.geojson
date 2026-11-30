@@ -27,6 +27,12 @@
     "lbl:bbox":"9.70038,56.43042,9.74038,56.47042",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8806468617971: \"1de6f144-5197-4c07-b285-d46cf96341f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2617409
+        "gn:id":2617409,
+        "ovtr:id":"1de6f144-5197-4c07-b285-d46cf96341f6"
     },
     "wof:country":"DK",
     "wof:geomhash":"af6197e106c54b9d7e00d4e672528115",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226118255,
-    "wof:lastmodified":1566722340,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lovskal",
     "wof:parent_id":1394014051,
     "wof:placetype":"locality",

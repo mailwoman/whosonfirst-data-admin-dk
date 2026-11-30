@@ -27,6 +27,12 @@
     "lbl:bbox":"11.8694,55.69877,11.9094,55.73877",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8116004307646: \"d5d33c11-e7ec-4ce4-8eb7-c79a3e89acc3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616307
+        "gn:id":2616307,
+        "ovtr:id":"d5d33c11-e7ec-4ce4-8eb7-c79a3e89acc3"
     },
     "wof:country":"DK",
     "wof:geomhash":"0aba89a16d8d1d25a6f39fb9fd771292",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293454565,
-    "wof:lastmodified":1566721613,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norre Hyllinge",
     "wof:parent_id":1394014067,
     "wof:placetype":"locality",

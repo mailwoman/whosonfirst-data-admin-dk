@@ -27,6 +27,12 @@
     "lbl:bbox":"8.75356,55.43648,8.79356,55.47648",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8236714109277: \"cabf78a2-686f-4134-adb3-60bc62f3f813\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613104
+        "gn:id":2613104,
+        "ovtr:id":"cabf78a2-686f-4134-adb3-60bc62f3f813"
     },
     "wof:country":"DK",
     "wof:geomhash":"ceb63369416cf7b6b05edb168b440224",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343931915,
-    "wof:lastmodified":1566721533,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sonder Boel",
     "wof:parent_id":1394014103,
     "wof:placetype":"locality",

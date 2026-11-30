@@ -27,6 +27,12 @@
     "lbl:bbox":"9.61377,55.52213,9.65377,55.56213",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8425875324630: \"dac3fed0-bbcb-478f-83db-d0b188833410\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,7 +67,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2623732
+        "gn:id":2623732,
+        "ovtr:id":"dac3fed0-bbcb-478f-83db-d0b188833410"
     },
     "wof:country":"DK",
     "wof:geomhash":"cb6baed46e5fa26d42fb7db7aefd11ae",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1243146211,
-    "wof:lastmodified":1566722272,
+    "wof:lastmodified":1796066469,
     "wof:name":"Borup",
     "wof:parent_id":1394014037,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"9.45668,55.1387,9.49668,55.1787",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8316206168331: \"84c4c982-da3a-4cb5-a90c-4afbf7275296\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2623025
+        "gn:id":2623025,
+        "ovtr:id":"84c4c982-da3a-4cb5-a90c-4afbf7275296"
     },
     "wof:country":"DK",
     "wof:geomhash":"5549d81f2a4a91ed7a1b34b18acd5600",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360243919,
-    "wof:lastmodified":1566721776,
+    "wof:lastmodified":1796066469,
     "wof:name":"Diernaes",
     "wof:parent_id":1159297747,
     "wof:placetype":"locality",

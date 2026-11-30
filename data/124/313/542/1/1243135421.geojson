@@ -27,6 +27,12 @@
     "lbl:bbox":"10.29172,56.50943,10.33172,56.54943",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8582311915176: \"aff8bd5f-6838-4e89-97bc-a8ef46ab561d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2617649
+        "gn:id":2617649,
+        "ovtr:id":"aff8bd5f-6838-4e89-97bc-a8ef46ab561d"
     },
     "wof:country":"DK",
     "wof:geomhash":"e4e0ac36db1afec535361f80a6dbc034",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243135421,
-    "wof:lastmodified":1566722270,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lille Sjorup",
     "wof:parent_id":1394014011,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"9.93407,56.65937,9.97407,56.69937",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8139064712099: \"1674cde4-4649-4f72-868f-cc0fce1e03d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2619698
+        "gn:id":2619698,
+        "ovtr:id":"1674cde4-4649-4f72-868f-cc0fce1e03d7"
     },
     "wof:country":"DK",
     "wof:geomhash":"cd5dd4a9a0f5aa5ed680ae48b9a696df",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1310368003,
-    "wof:lastmodified":1566721755,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hovtved",
     "wof:parent_id":1394014035,
     "wof:placetype":"locality",

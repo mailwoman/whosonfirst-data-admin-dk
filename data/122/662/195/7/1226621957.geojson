@@ -27,6 +27,12 @@
     "lbl:bbox":"9.46438,56.17074,9.50438,56.21074",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8801411916861: \"9cf59559-f57b-4402-be37-11289ede9d4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615602
+        "gn:id":2615602,
+        "ovtr:id":"9cf59559-f57b-4402-be37-11289ede9d4c"
     },
     "wof:country":"DK",
     "wof:geomhash":"61d65d6376c69e02cf160e89c9c731ce",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226621957,
-    "wof:lastmodified":1566722365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oster Bording",
     "wof:parent_id":1394014121,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"11.05506,54.75402,11.09506,54.79402",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8454402011864: \"2aa454ae-4c2d-4884-b718-5f6904b90970\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616062
+        "gn:id":2616062,
+        "ovtr:id":"2aa454ae-4c2d-4884-b718-5f6904b90970"
     },
     "wof:country":"DK",
     "wof:geomhash":"d613149eb35cde5ecdcf8f12ac2fb2f5",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226416967,
-    "wof:lastmodified":1566722361,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naesby",
     "wof:parent_id":1394013983,
     "wof:placetype":"locality",

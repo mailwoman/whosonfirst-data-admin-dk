@@ -27,6 +27,12 @@
     "lbl:bbox":"11.37334,54.82312,11.41334,54.86312",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8217388591618: \"56ea72cd-8094-4896-bf27-7d40ed7406ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2618971
+        "gn:id":2618971,
+        "ovtr:id":"56ea72cd-8094-4896-bf27-7d40ed7406ef"
     },
     "wof:country":"DK",
     "wof:geomhash":"d6e83006693785876cecda8b3034bf5e",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259648525,
-    "wof:lastmodified":1566722304,
+    "wof:lastmodified":1796066469,
     "wof:name":"Keldernaesskov",
     "wof:parent_id":1394013983,
     "wof:placetype":"locality",

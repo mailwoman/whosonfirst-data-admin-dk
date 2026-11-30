@@ -27,6 +27,12 @@
     "lbl:bbox":"11.92219,55.68415,11.96219,55.72415",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8141276882618: \"6cc7c5cd-1526-4a0a-8d04-7ad02670d757\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2614174
+        "gn:id":2614174,
+        "ovtr:id":"6cc7c5cd-1526-4a0a-8d04-7ad02670d757"
     },
     "wof:country":"DK",
     "wof:geomhash":"45fef870c0d2fe249ccf583306bab0d5",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1292962679,
-    "wof:lastmodified":1566721606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saeby",
     "wof:parent_id":1394014067,
     "wof:placetype":"locality",

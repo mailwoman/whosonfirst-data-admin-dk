@@ -27,6 +27,12 @@
     "lbl:bbox":"9.78872,56.56833,9.82872,56.60833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8535363813573: \"ff116eb4-ffd0-4c23-b86a-b217ebbd28df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2620071
+        "gn:id":2620071,
+        "ovtr:id":"ff116eb4-ffd0-4c23-b86a-b217ebbd28df"
     },
     "wof:country":"DK",
     "wof:geomhash":"133e12030de88bac79dc35ecf4eba9b7",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226712497,
-    "wof:lastmodified":1566722356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Holmgarde",
     "wof:parent_id":1394014035,
     "wof:placetype":"locality",

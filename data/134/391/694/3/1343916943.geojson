@@ -27,6 +27,12 @@
     "lbl:bbox":"9.87868,55.3344,9.91868,55.3744",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819296810274: \"423984fe-b9b9-4d24-b6ca-1352815ddbbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2622544
+        "gn:id":2622544,
+        "ovtr:id":"423984fe-b9b9-4d24-b6ca-1352815ddbbb"
     },
     "wof:country":"DK",
     "wof:geomhash":"9d362a1a7fe987eda1db8c3b5d749272",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343916943,
-    "wof:lastmodified":1566721507,
+    "wof:lastmodified":1796066469,
     "wof:name":"Emtekaer",
     "wof:parent_id":1394014063,
     "wof:placetype":"locality",

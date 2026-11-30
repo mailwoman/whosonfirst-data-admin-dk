@@ -27,6 +27,12 @@
     "lbl:bbox":"11.35432,54.73463,11.39432,54.77463",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8831720145328: \"0dbe8782-b613-413f-b297-a19877f05ffe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2610379
+        "gn:id":2610379,
+        "ovtr:id":"0dbe8782-b613-413f-b297-a19877f05ffe"
     },
     "wof:country":"DK",
     "wof:geomhash":"a88bdf84564fd231572740c9e2031ce0",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209476851,
-    "wof:lastmodified":1566721689,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vester Skorringe",
     "wof:parent_id":1394013983,
     "wof:placetype":"locality",

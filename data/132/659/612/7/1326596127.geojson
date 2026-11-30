@@ -27,6 +27,12 @@
     "lbl:bbox":"8.13622,56.24117,8.17622,56.28117",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8677486745157: \"de3ec1c2-4d2a-4869-b8eb-f9c68410e118\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615790
+        "gn:id":2615790,
+        "ovtr:id":"de3ec1c2-4d2a-4869-b8eb-f9c68410e118"
     },
     "wof:country":"DK",
     "wof:geomhash":"b9caf4a472ff9f1ad78bf3a6c5d4f0d3",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326596127,
-    "wof:lastmodified":1566721477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oby",
     "wof:parent_id":1394014015,
     "wof:placetype":"locality",

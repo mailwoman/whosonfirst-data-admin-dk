@@ -27,6 +27,12 @@
     "lbl:bbox":"11.19055,55.6362,11.23055,55.6762",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8110040980579: \"09b4fac4-5759-4f00-92df-7c40ab02716b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2609946
+        "gn:id":2609946,
+        "ovtr:id":"09b4fac4-5759-4f00-92df-7c40ab02716b"
     },
     "wof:country":"DK",
     "wof:geomhash":"b122e3f2795e80f31d0dfeff39f0fbd4",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343727041,
-    "wof:lastmodified":1566721548,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vaerslev",
     "wof:parent_id":1394013985,
     "wof:placetype":"locality",

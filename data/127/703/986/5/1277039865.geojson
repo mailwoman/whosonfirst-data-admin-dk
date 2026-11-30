@@ -27,6 +27,12 @@
     "lbl:bbox":"11.59393,55.17922,11.63393,55.21922",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8562912504353: \"14c86c49-d507-4a5f-a3ae-7eaec130f58e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2619076
+        "gn:id":2619076,
+        "ovtr:id":"14c86c49-d507-4a5f-a3ae-7eaec130f58e"
     },
     "wof:country":"DK",
     "wof:geomhash":"8f5fd430f75fec8df79bc2a355bad46f",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1277039865,
-    "wof:lastmodified":1566721653,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karrebaekstorp",
     "wof:parent_id":1394013979,
     "wof:placetype":"locality",

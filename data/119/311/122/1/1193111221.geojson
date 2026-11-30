@@ -27,6 +27,12 @@
     "lbl:bbox":"10.13147,55.40808,10.17147,55.44808",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8656052879281: \"7f08c92d-716a-4a4d-95f4-7fda974b16a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2610683
+        "gn:id":2610683,
+        "ovtr:id":"7f08c92d-716a-4a4d-95f4-7fda974b16a6"
     },
     "wof:country":"DK",
     "wof:geomhash":"79ec91c7aa8e6c493947c7279b3d9128",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193111221,
-    "wof:lastmodified":1566721724,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vaede",
     "wof:parent_id":1394014053,
     "wof:placetype":"locality",

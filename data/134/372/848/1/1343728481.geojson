@@ -27,6 +27,12 @@
     "lbl:bbox":"9.97028,56.38408,10.01028,56.42408",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8855982618962: \"95f2d7bc-347b-4042-aec2-ed754b090f38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2609944
+        "gn:id":2609944,
+        "ovtr:id":"95f2d7bc-347b-4042-aec2-ed754b090f38"
     },
     "wof:country":"DK",
     "wof:geomhash":"29c59bf23e7b20358f21310b0b01751f",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343728481,
-    "wof:lastmodified":1566721548,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vaerum",
     "wof:parent_id":1394013975,
     "wof:placetype":"locality",

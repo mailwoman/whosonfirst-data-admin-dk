@@ -27,6 +27,12 @@
     "lbl:bbox":"10.77301,56.494,10.81301,56.534",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8447790452533: \"640c0274-80f9-4daa-8a00-2e69397ad8a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2623333
+        "gn:id":2623333,
+        "ovtr:id":"640c0274-80f9-4daa-8a00-2e69397ad8a0"
     },
     "wof:country":"DK",
     "wof:geomhash":"8c615d94f926f27678f75f0474198259",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226208737,
-    "wof:lastmodified":1566722337,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brondstrup",
     "wof:parent_id":1394014011,
     "wof:placetype":"locality",

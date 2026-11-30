@@ -27,6 +27,12 @@
     "lbl:bbox":"11.99879,55.02007,12.03879,55.06007",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8096114496893: \"70b79ac0-b1f1-49fd-bd86-cbb836df8d8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615576
+        "gn:id":2615576,
+        "ovtr:id":"70b79ac0-b1f1-49fd-bd86-cbb836df8d8b"
     },
     "wof:country":"DK",
     "wof:geomhash":"47abb2da469ca7e17519454f48103043",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293254029,
-    "wof:lastmodified":1566721599,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oster Egesborg",
     "wof:parent_id":1394013993,
     "wof:placetype":"locality",

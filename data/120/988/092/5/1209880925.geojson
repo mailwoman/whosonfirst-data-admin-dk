@@ -27,6 +27,12 @@
     "lbl:bbox":"11.64966,55.24638,11.68966,55.28638",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8084501715507: \"b86692df-241c-43a1-b8c6-4e5f0aeaf99e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615745
+        "gn:id":2615745,
+        "ovtr:id":"b86692df-241c-43a1-b8c6-4e5f0aeaf99e"
     },
     "wof:country":"DK",
     "wof:geomhash":"2619cf3668739653fe8a50c81d5bfc10",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1209880925,
-    "wof:lastmodified":1566721713,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ollerup",
     "wof:parent_id":1394013979,
     "wof:placetype":"locality",

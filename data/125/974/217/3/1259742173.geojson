@@ -27,6 +27,12 @@
     "lbl:bbox":"10.86293,55.07088,10.90293,55.11088",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8579109516997: \"fdd1c756-a7a7-4392-9800-65a11ab39843\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613818
+        "gn:id":2613818,
+        "ovtr:id":"fdd1c756-a7a7-4392-9800-65a11ab39843"
     },
     "wof:country":"DK",
     "wof:geomhash":"647a66742cf06d3e13febd443cc226e9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259742173,
-    "wof:lastmodified":1566722319,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skattebolle",
     "wof:parent_id":1394013991,
     "wof:placetype":"locality",

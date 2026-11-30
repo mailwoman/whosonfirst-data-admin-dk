@@ -27,6 +27,12 @@
     "lbl:bbox":"9.45304,55.70727,9.49304,55.74727",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8944434670378: \"155fc306-81c5-413a-bed9-3325d0468a69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2619985
+        "gn:id":2619985,
+        "ovtr:id":"155fc306-81c5-413a-bed9-3325d0468a69"
     },
     "wof:country":"DK",
     "wof:geomhash":"1a1d8604f10b42a98b058efaf04dd489",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1277033655,
-    "wof:lastmodified":1566721650,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hogsholt",
     "wof:parent_id":1394014101,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":10.9187,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758421704363: \"3cf41ef4-a0e3-4123-95cb-d40a4d4543a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:concordances":{
         "gn:id":2621226,
         "gp:id":553635,
+        "ovtr:id":"3cf41ef4-a0e3-4123-95cb-d40a4d4543a6",
         "qs_pg:id":232490
     },
     "wof:country":"DK",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1125965047,
-    "wof:lastmodified":1566722087,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gren\u00e5 Strand",
     "wof:parent_id":1394014011,
     "wof:placetype":"locality",

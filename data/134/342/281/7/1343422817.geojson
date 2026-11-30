@@ -27,6 +27,12 @@
     "lbl:bbox":"11.71007,55.66188,11.75007,55.70188",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8604925124722: \"d457172e-47ec-4877-b5f8-834a2dade2a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612422
+        "gn:id":2612422,
+        "ovtr:id":"d457172e-47ec-4877-b5f8-834a2dade2a1"
     },
     "wof:country":"DK",
     "wof:geomhash":"d6c813c78a1667322613233098a8524a",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343422817,
-    "wof:lastmodified":1566721540,
+    "wof:lastmodified":1796066469,
     "wof:name":"Store Grandlose",
     "wof:parent_id":1159297717,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"10.31717,56.36355,10.35717,56.40355",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465049182384: \"baadce68-0f14-48e2-9bdc-6cabd425e6e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2623764
+        "gn:id":2623764,
+        "ovtr:id":"baadce68-0f14-48e2-9bdc-6cabd425e6e0"
     },
     "wof:country":"DK",
     "wof:geomhash":"3ea8bbdea6f2ae2b654fe681cc6f7f48",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1193244743,
-    "wof:lastmodified":1566721716,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bojen",
     "wof:parent_id":1394014081,
     "wof:placetype":"locality",

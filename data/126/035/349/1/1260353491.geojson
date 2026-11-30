@@ -27,6 +27,12 @@
     "lbl:bbox":"10.47932,55.09191,10.51932,55.13191",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8350055741129: \"950ca343-ebfc-47ee-886b-06556935f22e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2614601
+        "gn:id":2614601,
+        "ovtr:id":"950ca343-ebfc-47ee-886b-06556935f22e"
     },
     "wof:country":"DK",
     "wof:geomhash":"5f5e4a4451a729d6ea19331ad177eeda",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260353491,
-    "wof:lastmodified":1566721741,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rodme",
     "wof:parent_id":1394014043,
     "wof:placetype":"locality",

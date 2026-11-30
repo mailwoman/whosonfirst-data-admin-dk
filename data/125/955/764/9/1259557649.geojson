@@ -27,6 +27,12 @@
     "lbl:bbox":"10.25377,55.42959,10.29377,55.46959",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179105514735: \"5615fe47-e3c9-4a1b-af69-e62b6ace3942\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613559
+        "gn:id":2613559,
+        "ovtr:id":"5615fe47-e3c9-4a1b-af69-e62b6ace3942"
     },
     "wof:country":"DK",
     "wof:geomhash":"88075ca3de0c266b16a01d532817382f",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259557649,
-    "wof:lastmodified":1566722305,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skovs-Hjrup",
     "wof:parent_id":1394014029,
     "wof:placetype":"locality",

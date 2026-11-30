@@ -27,6 +27,12 @@
     "lbl:bbox":"9.98688,55.99694,10.02688,56.03694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465095698470: \"91994b27-0397-4a70-a4e7-c2317d681838\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2619498
+        "gn:id":2619498,
+        "ovtr:id":"91994b27-0397-4a70-a4e7-c2317d681838"
     },
     "wof:country":"DK",
     "wof:geomhash":"263c367eec1a6ca85bb2f4d5d94f028b",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259346121,
-    "wof:lastmodified":1566722317,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hvolbaek",
     "wof:parent_id":-4,
     "wof:placetype":"locality",

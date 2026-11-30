@@ -27,6 +27,12 @@
     "lbl:bbox":"11.57912,54.66917,11.61912,54.70917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240706910808: \"2c2c604d-5bc3-454a-989a-02885d2c37c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615746
+        "gn:id":2615746,
+        "ovtr:id":"2c2c604d-5bc3-454a-989a-02885d2c37c8"
     },
     "wof:country":"DK",
     "wof:geomhash":"5b162098ce1e82224ace38f9c5555e95",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243328405,
-    "wof:lastmodified":1566722282,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ollebolle",
     "wof:parent_id":1159297737,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"10.37599,56.15538,10.41599,56.19538",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733180663787: \"dcd299f2-b8bc-4d8e-8e47-96b564c685af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2624009
+        "gn:id":2624009,
+        "ovtr:id":"dcd299f2-b8bc-4d8e-8e47-96b564c685af"
     },
     "wof:country":"DK",
     "wof:geomhash":"f4d101d9daa16bd82f4e32a003c019bb",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1260248289,
-    "wof:lastmodified":1566721727,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bjodstrup",
     "wof:parent_id":1394014081,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"10.04775,55.2302,10.08775,55.2702",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733168327216: \"4386626d-f791-43ec-940f-26c3f0aaa589\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2622098
+        "gn:id":2622098,
+        "ovtr:id":"4386626d-f791-43ec-940f-26c3f0aaa589"
     },
     "wof:country":"DK",
     "wof:geomhash":"e3429164198b76b0304deca7585c48e8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243146261,
-    "wof:lastmodified":1566722272,
+    "wof:lastmodified":1796066469,
     "wof:name":"Flemlose",
     "wof:parent_id":1394014071,
     "wof:placetype":"locality",

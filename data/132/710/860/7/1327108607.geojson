@@ -27,6 +27,12 @@
     "lbl:bbox":"8.70575,54.90574,8.74575,54.94574",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8018532861158: \"2952e69f-836c-4e81-97f7-4fa2b4ac026b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616202
+        "gn:id":2616202,
+        "ovtr:id":"2952e69f-836c-4e81-97f7-4fa2b4ac026b"
     },
     "wof:country":"DK",
     "wof:geomhash":"66ea7199536bfc768bb3f1823490cb27",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327108607,
-    "wof:lastmodified":1566721501,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norrevaerre",
     "wof:parent_id":1394014091,
     "wof:placetype":"locality",

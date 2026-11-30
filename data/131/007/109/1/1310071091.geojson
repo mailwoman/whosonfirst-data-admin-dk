@@ -27,6 +27,12 @@
     "lbl:bbox":"9.68293,57.28456,9.72293,57.32456",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8027624545080: \"689c9272-6315-467f-8f7c-87f6f78012ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2623345
+        "gn:id":2623345,
+        "ovtr:id":"689c9272-6315-467f-8f7c-87f6f78012ce"
     },
     "wof:country":"DK",
     "wof:geomhash":"ee1fbd5af129eff63308d5ec2d712249",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1310071091,
-    "wof:lastmodified":1566721752,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brodslev",
     "wof:parent_id":1394014003,
     "wof:placetype":"locality",

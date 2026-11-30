@@ -27,6 +27,12 @@
     "lbl:bbox":"11.90723,55.21892,11.94723,55.25892",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8579365311531: \"be9692a0-abea-4455-831f-68268c9fcf26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612897
+        "gn:id":2612897,
+        "ovtr:id":"be9692a0-abea-4455-831f-68268c9fcf26"
     },
     "wof:country":"DK",
     "wof:geomhash":"603a7bdbe4ce55f8942d653cc6c105a0",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1310566045,
-    "wof:lastmodified":1566721773,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sorup",
     "wof:parent_id":1394013979,
     "wof:placetype":"locality",

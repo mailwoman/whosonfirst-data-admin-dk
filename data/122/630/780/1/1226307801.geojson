@@ -27,6 +27,12 @@
     "lbl:bbox":"11.39697,55.73351,11.43697,55.77351",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8348576544775: \"8ef6b949-b008-4707-b804-314a9c10cd9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2624059
+        "gn:id":2624059,
+        "ovtr:id":"8ef6b949-b008-4707-b804-314a9c10cd9c"
     },
     "wof:country":"DK",
     "wof:geomhash":"4e423ae5da7e0ca251df6fda361ce55b",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226307801,
-    "wof:lastmodified":1566722363,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bjergeso",
     "wof:parent_id":1394014017,
     "wof:placetype":"locality",

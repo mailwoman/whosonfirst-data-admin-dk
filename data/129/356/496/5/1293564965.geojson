@@ -27,6 +27,12 @@
     "lbl:bbox":"9.06485,56.14122,9.10485,56.18122",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8962690423886: \"7a39b5f4-e331-4fe9-a2a1-ec7b86c6f58a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2621842
+        "gn:id":2621842,
+        "ovtr:id":"7a39b5f4-e331-4fe9-a2a1-ec7b86c6f58a"
     },
     "wof:country":"DK",
     "wof:geomhash":"9e44d048164cfd03db990f6dffdf0a24",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293564965,
-    "wof:lastmodified":1566721604,
+    "wof:lastmodified":1796066469,
     "wof:name":"Frolund",
     "wof:parent_id":1159297725,
     "wof:placetype":"locality",

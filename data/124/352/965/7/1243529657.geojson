@@ -27,6 +27,12 @@
     "lbl:bbox":"9.98098,56.67903,10.02098,56.71903",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8448231948922: \"f8c1eefd-6c03-458f-8df6-b86624a4af6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2624284
+        "gn:id":2624284,
+        "ovtr:id":"f8c1eefd-6c03-458f-8df6-b86624a4af6d"
     },
     "wof:country":"DK",
     "wof:geomhash":"6866d85b0f2788481272d63ec2d32272",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243529657,
-    "wof:lastmodified":1566722252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barsbol",
     "wof:parent_id":1394014035,
     "wof:placetype":"locality",

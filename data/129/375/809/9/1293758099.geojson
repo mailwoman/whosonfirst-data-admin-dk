@@ -27,6 +27,12 @@
     "lbl:bbox":"11.84509,54.84179,11.88509,54.88179",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764797806999: \"f4a1d75e-ee53-4fd1-bbed-aec62257502b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612507
+        "gn:id":2612507,
+        "ovtr:id":"f4a1d75e-ee53-4fd1-bbed-aec62257502b"
     },
     "wof:country":"DK",
     "wof:geomhash":"866e4f0273a42309ec568a2aa4395b42",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293758099,
-    "wof:lastmodified":1566721621,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stodstrup",
     "wof:parent_id":1159297737,
     "wof:placetype":"locality",

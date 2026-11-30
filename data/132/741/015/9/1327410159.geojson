@@ -27,6 +27,12 @@
     "lbl:bbox":"12.16651,56.04125,12.20651,56.08125",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8536646434025: \"214918ce-d23e-423b-83f6-6fe646bb587d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616779
+        "gn:id":2616779,
+        "ovtr:id":"214918ce-d23e-423b-83f6-6fe646bb587d"
     },
     "wof:country":"DK",
     "wof:geomhash":"cb311e7993eb37f5711f8c1c955bf381",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1327410159,
-    "wof:lastmodified":1566721484,
+    "wof:lastmodified":1796066469,
     "wof:name":"Monge",
     "wof:parent_id":1394014111,
     "wof:placetype":"locality",

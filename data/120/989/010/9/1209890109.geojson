@@ -27,6 +27,12 @@
     "lbl:bbox":"10.69196,54.83456,10.73196,54.87456",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8071449590077: \"2fd685cf-01cc-4ed8-b7b8-a271470f7b23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2620667
+        "gn:id":2620667,
+        "ovtr:id":"2fd685cf-01cc-4ed8-b7b8-a271470f7b23"
     },
     "wof:country":"DK",
     "wof:geomhash":"9fd1e4661e6aadc782e94922248ff52d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209890109,
-    "wof:lastmodified":1566721708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Havbolle",
     "wof:parent_id":1394013991,
     "wof:placetype":"locality",

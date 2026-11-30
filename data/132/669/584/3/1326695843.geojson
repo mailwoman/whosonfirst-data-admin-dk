@@ -27,6 +27,12 @@
     "lbl:bbox":"10.2359,56.78468,10.2759,56.82468",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8166782995301: \"6359051f-70c5-416a-ad7a-bed2fba63090\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613029
+        "gn:id":2613029,
+        "ovtr:id":"6359051f-70c5-416a-ad7a-bed2fba63090"
     },
     "wof:country":"DK",
     "wof:geomhash":"fed15dfb51724e0d6772cfd618b0536c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326695843,
-    "wof:lastmodified":1566721474,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sonder Hurup",
     "wof:parent_id":1394014035,
     "wof:placetype":"locality",

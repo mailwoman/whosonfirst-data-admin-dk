@@ -27,6 +27,12 @@
     "lbl:bbox":"8.32918,56.37038,8.36918,56.41038",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8257539625711: \"d93b2612-e677-4e95-bf9c-95926388153c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616838
+        "gn:id":2616838,
+        "ovtr:id":"d93b2612-e677-4e95-bf9c-95926388153c"
     },
     "wof:country":"DK",
     "wof:geomhash":"bbf8bc8faa5386bc832a31df80b00c65",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293258541,
-    "wof:lastmodified":1566721599,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moborg",
     "wof:parent_id":1394014075,
     "wof:placetype":"locality",

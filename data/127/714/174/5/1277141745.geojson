@@ -27,6 +27,12 @@
     "lbl:bbox":"12.03411,55.38602,12.07411,55.42602",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8748416835135: \"741c4a8f-509a-4167-84b1-98794097b8d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2622062
+        "gn:id":2622062,
+        "ovtr:id":"741c4a8f-509a-4167-84b1-98794097b8d4"
     },
     "wof:country":"DK",
     "wof:geomhash":"175fbb6607379dd3a0bcd03d406b4dfc",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1277141745,
-    "wof:lastmodified":1566721646,
+    "wof:lastmodified":1796066469,
     "wof:name":"Flojterup",
     "wof:parent_id":1394014027,
     "wof:placetype":"locality",

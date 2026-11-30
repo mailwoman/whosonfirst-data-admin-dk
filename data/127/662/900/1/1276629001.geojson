@@ -27,6 +27,12 @@
     "lbl:bbox":"9.34303,55.83681,9.38303,55.87681",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8542065705290: \"47e2f085-5f1a-4b71-b0a5-e44c303f7eb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613020
+        "gn:id":2613020,
+        "ovtr:id":"47e2f085-5f1a-4b71-b0a5-e44c303f7eb0"
     },
     "wof:country":"DK",
     "wof:geomhash":"22653b3d0061358ee5d19ca5eb631a91",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276629001,
-    "wof:lastmodified":1566721669,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sonder Kollemorten",
     "wof:parent_id":1394014101,
     "wof:placetype":"locality",

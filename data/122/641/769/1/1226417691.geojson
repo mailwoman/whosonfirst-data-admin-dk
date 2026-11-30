@@ -27,6 +27,12 @@
     "lbl:bbox":"9.34292,56.78454,9.38292,56.82454",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607802111226: \"6db43188-1bd8-407a-8898-e8c176f9c12a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612504
+        "gn:id":2612504,
+        "ovtr:id":"6db43188-1bd8-407a-8898-e8c176f9c12a"
     },
     "wof:country":"DK",
     "wof:geomhash":"4f4a09f34628c56862e3068086cd7f4c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226417691,
-    "wof:lastmodified":1566722360,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stottrup",
     "wof:parent_id":1159297741,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"11.55154,55.51439,11.59154,55.55439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960030544351: \"7a039485-64b7-4b3a-b50b-1f75a05d73df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611624
+        "gn:id":2611624,
+        "ovtr:id":"7a039485-64b7-4b3a-b50b-1f75a05d73df"
     },
     "wof:country":"DK",
     "wof:geomhash":"167c860c85ea62c7f8f293b4734ad684",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259941835,
-    "wof:lastmodified":1566722315,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tjorntved",
     "wof:parent_id":1394014099,
     "wof:placetype":"locality",

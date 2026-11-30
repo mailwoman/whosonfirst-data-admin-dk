@@ -27,6 +27,12 @@
     "lbl:bbox":"12.2207,54.90988,12.2607,54.94988",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8711248778157: \"26e769ca-f51a-463a-be3c-838e5826c476\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613062
+        "gn:id":2613062,
+        "ovtr:id":"26e769ca-f51a-463a-be3c-838e5826c476"
     },
     "wof:country":"DK",
     "wof:geomhash":"4bcfafa5f55bdccefd431848a65d4411",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226823557,
-    "wof:lastmodified":1566722353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sonder Frenderup",
     "wof:parent_id":1394013993,
     "wof:placetype":"locality",

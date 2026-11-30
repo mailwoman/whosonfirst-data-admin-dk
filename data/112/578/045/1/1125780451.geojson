@@ -16,6 +16,13 @@
     "lbl:longitude":12.360091,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2624341: \"Ballerup\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2624341"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -129,6 +136,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":2624341,
         "gp:id":552198,
         "qs_pg:id":1079041,
         "wd:id":"Q28143"
@@ -146,7 +154,7 @@
         }
     ],
     "wof:id":1125780451,
-    "wof:lastmodified":1690874818,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ballerup",
     "wof:parent_id":1394014129,
     "wof:placetype":"locality",

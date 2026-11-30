@@ -27,6 +27,12 @@
     "lbl:bbox":"10.51356,55.11907,10.55356,55.15907",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8344750320263: \"08636fd0-15c6-4999-b80b-fdf8bad2de76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2619962
+        "gn:id":2619962,
+        "ovtr:id":"08636fd0-15c6-4999-b80b-fdf8bad2de76"
     },
     "wof:country":"DK",
     "wof:geomhash":"c0e1340eb206b987442308056de265a1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326894893,
-    "wof:lastmodified":1566721471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoje",
     "wof:parent_id":1394014043,
     "wof:placetype":"locality",

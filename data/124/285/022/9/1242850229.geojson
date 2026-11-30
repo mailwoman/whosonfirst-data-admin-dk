@@ -27,6 +27,12 @@
     "lbl:bbox":"10.14027,56.46279,10.18027,56.50279",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8660914327659: \"a1f2ea23-ab76-4154-8df7-80de3d85f84b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2624899
+        "gn:id":2624899,
+        "ovtr:id":"a1f2ea23-ab76-4154-8df7-80de3d85f84b"
     },
     "wof:country":"DK",
     "wof:geomhash":"654a348f7a193c10ff8d2afc458fe961",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242850229,
-    "wof:lastmodified":1566722290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Albaek",
     "wof:parent_id":1394013975,
     "wof:placetype":"locality",

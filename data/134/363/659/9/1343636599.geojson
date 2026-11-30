@@ -27,6 +27,12 @@
     "lbl:bbox":"8.7758,56.76189,8.8158,56.80189",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8830476817700: \"93cf9b68-4616-4709-832f-804d0de0aea6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2617476
+        "gn:id":2617476,
+        "ovtr:id":"93cf9b68-4616-4709-832f-804d0de0aea6"
     },
     "wof:country":"DK",
     "wof:geomhash":"83f813335b15ce0265f9ae5d043a04d2",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343636599,
-    "wof:lastmodified":1566721515,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lodderup",
     "wof:parent_id":1394014007,
     "wof:placetype":"locality",

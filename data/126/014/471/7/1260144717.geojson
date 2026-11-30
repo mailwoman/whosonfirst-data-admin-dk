@@ -27,6 +27,12 @@
     "lbl:bbox":"10.32334,54.84796,10.36334,54.88796",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8615078611660: \"9416535d-d502-4a38-a677-6b48c295780b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2610098
+        "gn:id":2610098,
+        "ovtr:id":"9416535d-d502-4a38-a677-6b48c295780b"
     },
     "wof:country":"DK",
     "wof:geomhash":"9c4ce9b91b253a846c18fd3bc35b55b7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260144717,
-    "wof:lastmodified":1566721731,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vodrup",
     "wof:parent_id":1394014069,
     "wof:placetype":"locality",

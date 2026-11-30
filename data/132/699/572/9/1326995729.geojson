@@ -27,6 +27,12 @@
     "lbl:bbox":"8.77378,56.78277,8.81378,56.82277",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8980195027618: \"d8d28705-1f95-411e-aec8-b464902b488f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2622568
+        "gn:id":2622568,
+        "ovtr:id":"d8d28705-1f95-411e-aec8-b464902b488f"
     },
     "wof:country":"DK",
     "wof:geomhash":"1a5988e5850851e64aa55efc8ebe8f10",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326995729,
-    "wof:lastmodified":1566721493,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elso",
     "wof:parent_id":1394014007,
     "wof:placetype":"locality",

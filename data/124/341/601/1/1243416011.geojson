@@ -27,6 +27,12 @@
     "lbl:bbox":"11.73758,54.70402,11.77758,54.74402",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8894604825247: \"2167c878-fcb8-417b-a62b-d30981a3fc17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613415
+        "gn:id":2613415,
+        "ovtr:id":"2167c878-fcb8-417b-a62b-d30981a3fc17"
     },
     "wof:country":"DK",
     "wof:geomhash":"becca7257cc571b3e31737a50a76b009",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243416011,
-    "wof:lastmodified":1566722266,
+    "wof:lastmodified":1796066469,
     "wof:name":"Slosserup",
     "wof:parent_id":1159297737,
     "wof:placetype":"locality",

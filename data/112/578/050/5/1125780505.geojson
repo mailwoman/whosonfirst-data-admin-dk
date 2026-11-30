@@ -16,6 +16,13 @@
     "lbl:longitude":12.529268,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2621942: \"Frederiksberg\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2621942"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -247,6 +254,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":2621942,
         "gp:id":553307,
         "qs_pg:id":1079045,
         "wd:id":"Q30096"
@@ -264,7 +272,7 @@
         }
     ],
     "wof:id":1125780505,
-    "wof:lastmodified":1690874819,
+    "wof:lastmodified":1796066469,
     "wof:name":"Frederiksberg",
     "wof:parent_id":1394014135,
     "wof:placetype":"locality",

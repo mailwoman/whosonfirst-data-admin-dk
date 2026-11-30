@@ -27,6 +27,12 @@
     "lbl:bbox":"9.95817,55.44864,9.99817,55.48864",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8771268611043: \"2e3e334f-fac3-401b-8e94-5e29f766f4ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2618391
+        "gn:id":2618391,
+        "ovtr:id":"2e3e334f-fac3-401b-8e94-5e29f766f4ff"
     },
     "wof:country":"DK",
     "wof:geomhash":"8cd6172056010507340c447a7fc37453",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243131179,
-    "wof:lastmodified":1566722270,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kostrup",
     "wof:parent_id":1394014063,
     "wof:placetype":"locality",

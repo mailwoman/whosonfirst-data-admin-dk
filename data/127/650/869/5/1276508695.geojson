@@ -27,6 +27,12 @@
     "lbl:bbox":"11.15313,54.85873,11.19313,54.89873",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8470178857940: \"fd1938da-2121-445a-b640-89839105753a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2617678
+        "gn:id":2617678,
+        "ovtr:id":"fd1938da-2121-445a-b640-89839105753a"
     },
     "wof:country":"DK",
     "wof:geomhash":"3b9c1e7d7e4e944dc36ab13d2a2e788d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276508695,
-    "wof:lastmodified":1566721644,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lille Lojtofte",
     "wof:parent_id":1394013983,
     "wof:placetype":"locality",

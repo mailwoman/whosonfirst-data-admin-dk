@@ -27,6 +27,12 @@
     "lbl:bbox":"9.50881,55.81694,9.54881,55.85694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8278396422240: \"0db95b38-8346-403b-906b-1c73fcfb526c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615747
+        "gn:id":2615747,
+        "ovtr:id":"0db95b38-8346-403b-906b-1c73fcfb526c"
     },
     "wof:country":"DK",
     "wof:geomhash":"bcf922d299d7426016bab51a59e91d7a",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326592969,
-    "wof:lastmodified":1566721478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olholm",
     "wof:parent_id":1394014087,
     "wof:placetype":"locality",

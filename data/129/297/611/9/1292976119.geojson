@@ -27,6 +27,12 @@
     "lbl:bbox":"9.33604,56.94551,9.37604,56.98551",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8808034873073: \"0f7be159-039d-4187-8599-d231c72bc32e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2623330
+        "gn:id":2623330,
+        "ovtr:id":"0f7be159-039d-4187-8599-d231c72bc32e"
     },
     "wof:country":"DK",
     "wof:geomhash":"8e54c6506966b7e3f7b7cafb25411e08",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1292976119,
-    "wof:lastmodified":1566721608,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brondum",
     "wof:parent_id":1159297741,
     "wof:placetype":"locality",

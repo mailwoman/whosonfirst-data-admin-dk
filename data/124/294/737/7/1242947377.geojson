@@ -27,6 +27,12 @@
     "lbl:bbox":"11.3295,55.56869,11.3695,55.60869",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8885285883575: \"26974830-4903-4802-9d72-ea704617491f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2617460
+        "gn:id":2617460,
+        "ovtr:id":"26974830-4903-4802-9d72-ea704617491f"
     },
     "wof:country":"DK",
     "wof:geomhash":"2cc8e423a0fc903d2a60b2d862907b5a",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242947377,
-    "wof:lastmodified":1566722259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Logtved",
     "wof:parent_id":1394013985,
     "wof:placetype":"locality",

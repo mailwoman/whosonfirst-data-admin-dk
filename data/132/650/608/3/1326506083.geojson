@@ -27,6 +27,12 @@
     "lbl:bbox":"9.2414,55.98591,9.2814,56.02591",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8245196506441: \"b8399c75-adfc-4bb3-b063-5bb881ef56a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613373
+        "gn:id":2613373,
+        "ovtr:id":"b8399c75-adfc-4bb3-b063-5bb881ef56a0"
     },
     "wof:country":"DK",
     "wof:geomhash":"be64d6229eb2fc31d46f432c6bc86ba6",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326506083,
-    "wof:lastmodified":1566721480,
+    "wof:lastmodified":1796066469,
     "wof:name":"Smedebaek",
     "wof:parent_id":1394014107,
     "wof:placetype":"locality",

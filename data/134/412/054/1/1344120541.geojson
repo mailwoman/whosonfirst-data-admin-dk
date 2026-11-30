@@ -27,6 +27,12 @@
     "lbl:bbox":"12.40209,55.88169,12.44209,55.92169",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8963262557721: \"ed64eeb5-bc15-4fb1-9cbe-c6c66cdb4020\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2621024
+        "gn:id":2621024,
+        "ovtr:id":"ed64eeb5-bc15-4fb1-9cbe-c6c66cdb4020"
     },
     "wof:country":"DK",
     "wof:geomhash":"e96ebf4cd2622c4d6f17e3e38ac35333",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1344120541,
-    "wof:lastmodified":1566721519,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunderod",
     "wof:parent_id":1394014147,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"9.19793,56.53719,9.23793,56.57719",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691495121914: \"34b469c5-8aab-4363-bb36-d58eecdf2538\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612989
+        "gn:id":2612989,
+        "ovtr:id":"34b469c5-8aab-4363-bb36-d58eecdf2538"
     },
     "wof:country":"DK",
     "wof:geomhash":"9a17540cc29c86d01cb150526db51b03",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1277140181,
-    "wof:lastmodified":1566721647,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sonder Orum",
     "wof:parent_id":1394014073,
     "wof:placetype":"locality",

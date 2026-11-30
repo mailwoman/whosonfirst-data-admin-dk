@@ -27,6 +27,12 @@
     "lbl:bbox":"9.89796,55.39518,9.93796,55.43518",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8887899654633: \"56920f16-fd39-4329-b4c2-22b2fc7e3bdb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2622592
+        "gn:id":2622592,
+        "ovtr:id":"56920f16-fd39-4329-b4c2-22b2fc7e3bdb"
     },
     "wof:country":"DK",
     "wof:geomhash":"660401ee7dc98290a1887911af76a65a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276618435,
-    "wof:lastmodified":1566721641,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elleso",
     "wof:parent_id":1394014063,
     "wof:placetype":"locality",

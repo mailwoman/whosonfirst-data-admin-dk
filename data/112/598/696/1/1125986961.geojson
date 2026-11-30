@@ -16,6 +16,13 @@
     "lbl:longitude":12.441523,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2614600: \"R\u00f8dovre\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2614600"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -159,6 +166,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":2614600,
         "gp:id":556665,
         "qs_pg:id":238460,
         "wd:id":"Q28230"
@@ -176,7 +184,7 @@
         }
     ],
     "wof:id":1125986961,
-    "wof:lastmodified":1690874809,
+    "wof:lastmodified":1796066469,
     "wof:name":"R\u00f8dovre",
     "wof:parent_id":1394014127,
     "wof:placetype":"locality",

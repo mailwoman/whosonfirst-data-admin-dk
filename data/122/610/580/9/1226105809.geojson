@@ -27,6 +27,12 @@
     "lbl:bbox":"12.4571,55.85512,12.4971,55.89512",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8886833565618: \"af1083c8-56da-4cf5-b266-9b6f6aab50fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2619368
+        "gn:id":2619368,
+        "ovtr:id":"af1083c8-56da-4cf5-b266-9b6f6aab50fe"
     },
     "wof:country":"DK",
     "wof:geomhash":"6f8a34d00c9c1433bdb8e8f127a65503",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226105809,
-    "wof:lastmodified":1566722332,
+    "wof:lastmodified":1796066469,
     "wof:name":"Isterod",
     "wof:parent_id":1394014143,
     "wof:placetype":"locality",

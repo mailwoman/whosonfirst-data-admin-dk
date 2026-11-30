@@ -27,6 +27,12 @@
     "lbl:bbox":"9.40115,55.34254,9.44115,55.38254",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595329062758: \"7dc9c306-d147-4fc5-bf8b-d5b375cc18a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2621837
+        "gn:id":2621837,
+        "ovtr:id":"7dc9c306-d147-4fc5-bf8b-d5b375cc18a6"
     },
     "wof:country":"DK",
     "wof:geomhash":"bdad719c7128e41c793c677fc0565c81",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310164561,
-    "wof:lastmodified":1566721764,
+    "wof:lastmodified":1796066469,
     "wof:name":"Froruprod",
     "wof:parent_id":1394014045,
     "wof:placetype":"locality",

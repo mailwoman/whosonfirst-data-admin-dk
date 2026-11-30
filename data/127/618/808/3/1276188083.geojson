@@ -27,6 +27,12 @@
     "lbl:bbox":"9.46601,55.99238,9.50601,56.03238",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898539603199: \"70163bfa-6f44-4f95-9e6e-ab833fb31e82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -447,7 +453,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2617420
+        "gn:id":2617420,
+        "ovtr:id":"70163bfa-6f44-4f95-9e6e-ab833fb31e82"
     },
     "wof:country":"DK",
     "wof:geomhash":"0452e37973bb4e0f865752f345037915",
@@ -461,7 +468,7 @@
         }
     ],
     "wof:id":1276188083,
-    "wof:lastmodified":1566721629,
+    "wof:lastmodified":1796066469,
     "wof:name":"Love",
     "wof:parent_id":1394014121,
     "wof:placetype":"locality",

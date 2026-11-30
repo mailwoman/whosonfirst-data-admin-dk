@@ -27,6 +27,12 @@
     "lbl:bbox":"9.91364,56.83939,9.95364,56.87939",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8687134795004: \"a73ec5d6-25d0-407c-a763-b8693b4e3296\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2621881
+        "gn:id":2621881,
+        "ovtr:id":"a73ec5d6-25d0-407c-a763-b8693b4e3296"
     },
     "wof:country":"DK",
     "wof:geomhash":"de060298aee0771b01c7f97213e09171",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293464963,
-    "wof:lastmodified":1566721592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fraeer",
     "wof:parent_id":1394014079,
     "wof:placetype":"locality",

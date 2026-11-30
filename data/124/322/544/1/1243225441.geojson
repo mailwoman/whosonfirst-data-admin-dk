@@ -27,6 +27,12 @@
     "lbl:bbox":"11.9494,55.13434,11.9894,55.17434",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8245353002600: \"0f00b32f-3f34-41d1-859b-4c2c356028e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612356
+        "gn:id":2612356,
+        "ovtr:id":"0f00b32f-3f34-41d1-859b-4c2c356028e0"
     },
     "wof:country":"DK",
     "wof:geomhash":"b0580e2a78594e5027296957bfc0e75c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243225441,
-    "wof:lastmodified":1566722275,
+    "wof:lastmodified":1796066469,
     "wof:name":"Store Rottinge",
     "wof:parent_id":1394013979,
     "wof:placetype":"locality",

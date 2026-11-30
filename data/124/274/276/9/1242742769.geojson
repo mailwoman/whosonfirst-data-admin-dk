@@ -27,6 +27,12 @@
     "lbl:bbox":"11.15215,55.52456,11.19215,55.56456",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534216946570: \"1ea05433-1d87-4859-9fff-58ed6300b52e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615374
+        "gn:id":2615374,
+        "ovtr:id":"1ea05433-1d87-4859-9fff-58ed6300b52e"
     },
     "wof:country":"DK",
     "wof:geomhash":"160e1664f7083934e78995af6a80a3e2",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242742769,
-    "wof:lastmodified":1566722256,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ornum",
     "wof:parent_id":1394013985,
     "wof:placetype":"locality",

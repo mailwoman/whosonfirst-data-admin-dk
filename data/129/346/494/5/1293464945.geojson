@@ -27,6 +27,12 @@
     "lbl:bbox":"10.13589,56.94224,10.17589,56.98224",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8169458304980: \"8ae1f4cf-a807-4535-86ce-261cbe7db664\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2618165
+        "gn:id":2618165,
+        "ovtr:id":"8ae1f4cf-a807-4535-86ce-261cbe7db664"
     },
     "wof:country":"DK",
     "wof:geomhash":"aa70feca2b1c6433f6a00c5a00508489",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293464945,
-    "wof:lastmodified":1566721593,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaersholm",
     "wof:parent_id":1159297743,
     "wof:placetype":"locality",

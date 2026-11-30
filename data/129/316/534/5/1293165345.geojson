@@ -27,6 +27,12 @@
     "lbl:bbox":"9.22529,55.26162,9.26529,55.30162",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8331239170948: \"eaec7627-b0d1-4ea6-8faa-55e14e55db6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2617294
+        "gn:id":2617294,
+        "ovtr:id":"eaec7627-b0d1-4ea6-8faa-55e14e55db6f"
     },
     "wof:country":"DK",
     "wof:geomhash":"569849e58f918aa154c924bb895ce598",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293165345,
-    "wof:lastmodified":1566721609,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lundsbaek",
     "wof:parent_id":1159297747,
     "wof:placetype":"locality",

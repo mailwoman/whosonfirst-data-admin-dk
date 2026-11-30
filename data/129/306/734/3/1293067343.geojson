@@ -27,6 +27,12 @@
     "lbl:bbox":"9.85077,56.5172,9.89077,56.5572",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8475636664125: \"c41929da-7c4f-4ce5-bb71-7c164e0e579c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615675
+        "gn:id":2615675,
+        "ovtr:id":"c41929da-7c4f-4ce5-bb71-7c164e0e579c"
     },
     "wof:country":"DK",
     "wof:geomhash":"d93b457404ba93ae212f1521a8da3f9c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293067343,
-    "wof:lastmodified":1566721589,
+    "wof:lastmodified":1796066469,
     "wof:name":"Orrild",
     "wof:parent_id":1394013975,
     "wof:placetype":"locality",

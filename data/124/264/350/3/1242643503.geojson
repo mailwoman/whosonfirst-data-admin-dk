@@ -27,6 +27,12 @@
     "lbl:bbox":"8.34794,55.94546,8.38794,55.98546",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8331533033439: \"85ced834-6a28-4ef0-bc00-03924fbca6f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612713
+        "gn:id":2612713,
+        "ovtr:id":"85ced834-6a28-4ef0-bc00-03924fbca6f1"
     },
     "wof:country":"DK",
     "wof:geomhash":"a87ad4585258a01cd65fd9721fe814a8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242643503,
-    "wof:lastmodified":1566722294,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stavning",
     "wof:parent_id":1394014019,
     "wof:placetype":"locality",

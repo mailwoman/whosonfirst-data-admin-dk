@@ -27,6 +27,12 @@
     "lbl:bbox":"11.94267,54.76892,11.98267,54.80892",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8178401340712: \"536ee441-1143-4088-ba69-2da0ed3a02f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616271
+        "gn:id":2616271,
+        "ovtr:id":"536ee441-1143-4088-ba69-2da0ed3a02f1"
     },
     "wof:country":"DK",
     "wof:geomhash":"91744e578324e6e345b92a80bf4236a8",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209777483,
-    "wof:lastmodified":1566721684,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norre Orslev",
     "wof:parent_id":1159297737,
     "wof:placetype":"locality",

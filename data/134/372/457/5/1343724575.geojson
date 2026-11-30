@@ -27,6 +27,12 @@
     "lbl:bbox":"9.32113,56.95713,9.36113,56.99713",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099935232983: \"2ee6f57c-dbdc-4fd3-b56b-12dae976493a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616063
+        "gn:id":2616063,
+        "ovtr:id":"2ee6f57c-dbdc-4fd3-b56b-12dae976493a"
     },
     "wof:country":"DK",
     "wof:geomhash":"9f3bdc175fd8a228c99bceb8e1832d4c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343724575,
-    "wof:lastmodified":1566721548,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naesborg",
     "wof:parent_id":1159297741,
     "wof:placetype":"locality",

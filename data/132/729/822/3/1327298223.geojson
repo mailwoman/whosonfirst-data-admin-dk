@@ -27,6 +27,12 @@
     "lbl:bbox":"10.65722,54.85572,10.69722,54.89572",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758069309264: \"b3153b91-e2ce-4a34-8c91-356c7dcf604c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2618987
+        "gn:id":2618987,
+        "ovtr:id":"b3153b91-e2ce-4a34-8c91-356c7dcf604c"
     },
     "wof:country":"DK",
     "wof:geomhash":"c97b84c3111e2146674e804313209018",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327298223,
-    "wof:lastmodified":1566721504,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaedeby Haver",
     "wof:parent_id":1394013991,
     "wof:placetype":"locality",

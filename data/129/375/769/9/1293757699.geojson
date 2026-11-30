@@ -27,6 +27,12 @@
     "lbl:bbox":"8.98043,55.44668,9.02043,55.48668",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8605361919496: \"89a7e494-6b76-4453-9b83-c05e629f1efc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616408
+        "gn:id":2616408,
+        "ovtr:id":"89a7e494-6b76-4453-9b83-c05e629f1efc"
     },
     "wof:country":"DK",
     "wof:geomhash":"e1d84210d9e61c65755fb6bf8291e684",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293757699,
-    "wof:lastmodified":1566721620,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norbolling",
     "wof:parent_id":1159297751,
     "wof:placetype":"locality",

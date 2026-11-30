@@ -27,6 +27,12 @@
     "lbl:bbox":"9.72144,56.44371,9.76144,56.48371",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8943579333187: \"6a44ca27-edef-4aa4-a60c-19e65dc37856\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611709
+        "gn:id":2611709,
+        "ovtr:id":"6a44ca27-edef-4aa4-a60c-19e65dc37856"
     },
     "wof:country":"DK",
     "wof:geomhash":"96c89f233946be4eb1ebbd2833ba5238",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293850217,
-    "wof:lastmodified":1566721597,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tindbaek",
     "wof:parent_id":1394014051,
     "wof:placetype":"locality",

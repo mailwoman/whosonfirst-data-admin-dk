@@ -27,6 +27,12 @@
     "lbl:bbox":"9.44377,55.67189,9.48377,55.71189",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8177829363919: \"dd6d1aa0-8929-41f8-bc0d-2a945b1c8340\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616215
+        "gn:id":2616215,
+        "ovtr:id":"dd6d1aa0-8929-41f8-bc0d-2a945b1c8340"
     },
     "wof:country":"DK",
     "wof:geomhash":"cde5a485698713c3af2f91e9f7d80ff4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310466255,
-    "wof:lastmodified":1566721748,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norre Vilstrup",
     "wof:parent_id":1394014101,
     "wof:placetype":"locality",

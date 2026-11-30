@@ -18,6 +18,12 @@
     "lbl:longitude":9.50734,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8822124684983: \"650aa591-0442-4d8d-9008-ccf6ca7c250f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:concordances":{
         "gn:id":2614621,
         "gp:id":15000093,
+        "ovtr:id":"650aa591-0442-4d8d-9008-ccf6ca7c250f",
         "qs_pg:id":1232898
     },
     "wof:country":"DK",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1125940701,
-    "wof:lastmodified":1566722030,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rodding",
     "wof:parent_id":1394014051,
     "wof:placetype":"locality",

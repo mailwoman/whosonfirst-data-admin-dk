@@ -27,6 +27,12 @@
     "lbl:bbox":"11.12475,55.73113,11.16475,55.77113",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8700410114640: \"9856ff08-d582-44e7-8899-d8c756c37ecc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2617625
+        "gn:id":2617625,
+        "ovtr:id":"9856ff08-d582-44e7-8899-d8c756c37ecc"
     },
     "wof:country":"DK",
     "wof:geomhash":"35466a82705e90ffe131bea01122716f",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276615741,
-    "wof:lastmodified":1566721641,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lille Vroj",
     "wof:parent_id":1394013985,
     "wof:placetype":"locality",

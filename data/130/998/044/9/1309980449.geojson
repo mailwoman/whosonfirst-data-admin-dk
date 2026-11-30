@@ -27,6 +27,12 @@
     "lbl:bbox":"11.82632,55.49335,11.86632,55.53335",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734811920478: \"eceab04c-aa45-4880-8993-6ac2d55cef49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2620010
+        "gn:id":2620010,
+        "ovtr:id":"eceab04c-aa45-4880-8993-6ac2d55cef49"
     },
     "wof:country":"DK",
     "wof:geomhash":"1b1a8fddd814450117bce2fb0ac0af6c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309980449,
-    "wof:lastmodified":1566722012,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hoed",
     "wof:parent_id":1394014123,
     "wof:placetype":"locality",

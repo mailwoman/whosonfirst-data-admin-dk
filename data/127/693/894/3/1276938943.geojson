@@ -27,6 +27,12 @@
     "lbl:bbox":"11.87231,55.24809,11.91231,55.28809",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8208146404968: \"64a79241-8546-469a-9652-46f3395d29bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2621316
+        "gn:id":2621316,
+        "ovtr:id":"64a79241-8546-469a-9652-46f3395d29bb"
     },
     "wof:country":"DK",
     "wof:geomhash":"e1e2195fbdfd6ab646e6f9360ab89387",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276938943,
-    "wof:lastmodified":1566721639,
+    "wof:lastmodified":1796066469,
     "wof:name":"Godstrup",
     "wof:parent_id":1394013979,
     "wof:placetype":"locality",

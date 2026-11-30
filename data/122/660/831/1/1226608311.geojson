@@ -27,6 +27,12 @@
     "lbl:bbox":"10.82581,56.30351,10.86581,56.34351",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8357376861303: \"3b0aca63-d3d8-46f5-91a8-295c1d92a0c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615610
+        "gn:id":2615610,
+        "ovtr:id":"3b0aca63-d3d8-46f5-91a8-295c1d92a0c8"
     },
     "wof:country":"DK",
     "wof:geomhash":"ded72dd763ec45bb569d7815b9cfed24",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226608311,
-    "wof:lastmodified":1566722343,
+    "wof:lastmodified":1796066469,
     "wof:name":"Osterballe",
     "wof:parent_id":1394014011,
     "wof:placetype":"locality",

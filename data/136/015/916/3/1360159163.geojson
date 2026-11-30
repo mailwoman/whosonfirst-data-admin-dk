@@ -27,6 +27,12 @@
     "lbl:bbox":"11.79088,55.19788,11.83088,55.23788",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8886778289228: \"26afb160-da6d-4418-8cde-a429adffec7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2614549
+        "gn:id":2614549,
+        "ovtr:id":"26afb160-da6d-4418-8cde-a429adffec7f"
     },
     "wof:country":"DK",
     "wof:geomhash":"5107a35d594dae08444c6b5488120b8b",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1360159163,
-    "wof:lastmodified":1566721780,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ronnebaek",
     "wof:parent_id":1394013979,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"11.51073,54.74292,11.55073,54.78292",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8586804775467: \"67ca8a7d-7508-4f30-b7a7-bf45a8e02a76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2614835
+        "gn:id":2614835,
+        "ovtr:id":"67ca8a7d-7508-4f30-b7a7-bf45a8e02a76"
     },
     "wof:country":"DK",
     "wof:geomhash":"d7d3ff7ba1c222058e3f79a686c84272",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209479965,
-    "wof:lastmodified":1566721688,
+    "wof:lastmodified":1796066469,
     "wof:name":"Revshale",
     "wof:parent_id":1394013983,
     "wof:placetype":"locality",

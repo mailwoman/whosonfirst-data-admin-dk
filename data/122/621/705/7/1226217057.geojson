@@ -27,6 +27,12 @@
     "lbl:bbox":"11.64777,54.84307,11.68777,54.88307",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8911506024938: \"6374190c-a18e-44b5-aff8-65dc063bbbd8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2619169
+        "gn:id":2619169,
+        "ovtr:id":"6374190c-a18e-44b5-aff8-65dc063bbbd8"
     },
     "wof:country":"DK",
     "wof:geomhash":"e13dfb444a48f011058fa3ede81948e0",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226217057,
-    "wof:lastmodified":1566722335,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kallo Skovby",
     "wof:parent_id":1159297737,
     "wof:placetype":"locality",

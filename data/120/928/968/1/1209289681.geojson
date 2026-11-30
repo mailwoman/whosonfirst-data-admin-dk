@@ -27,6 +27,12 @@
     "lbl:bbox":"9.43175,56.68629,9.47175,56.72629",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539498261177: \"cf1576fc-ad2b-48c2-901d-b380ba8b2396\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615604
+        "gn:id":2615604,
+        "ovtr:id":"cf1576fc-ad2b-48c2-901d-b380ba8b2396"
     },
     "wof:country":"DK",
     "wof:geomhash":"48407c86153ea81d555196fa016a9874",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209289681,
-    "wof:lastmodified":1566721712,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oster Bolle",
     "wof:parent_id":1159297741,
     "wof:placetype":"locality",

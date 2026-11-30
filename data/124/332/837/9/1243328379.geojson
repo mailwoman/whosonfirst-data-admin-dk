@@ -27,6 +27,12 @@
     "lbl:bbox":"11.69014,54.71016,11.73014,54.75016",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147548479235: \"5010e84c-22cf-4de3-ada8-c468b7a9da84\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2622973
+        "gn:id":2622973,
+        "ovtr:id":"5010e84c-22cf-4de3-ada8-c468b7a9da84"
     },
     "wof:country":"DK",
     "wof:geomhash":"dd8aa167fea639f9fb22e2aee36e4bf6",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243328379,
-    "wof:lastmodified":1566722282,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dollefjelde Langet",
     "wof:parent_id":1159297737,
     "wof:placetype":"locality",

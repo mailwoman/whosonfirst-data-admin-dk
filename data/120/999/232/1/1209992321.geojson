@@ -27,6 +27,12 @@
     "lbl:bbox":"9.87221,56.11958,9.91221,56.15958",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817499962609: \"09b3deed-d6ef-4d73-a7e7-291a4dfee255\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2619818
+        "gn:id":2619818,
+        "ovtr:id":"09b3deed-d6ef-4d73-a7e7-291a4dfee255"
     },
     "wof:country":"DK",
     "wof:geomhash":"3590ffa192be709532c51b612fbf5f57",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1209992321,
-    "wof:lastmodified":1566721682,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hover",
     "wof:parent_id":1159297721,
     "wof:placetype":"locality",

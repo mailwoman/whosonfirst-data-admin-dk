@@ -27,6 +27,12 @@
     "lbl:bbox":"9.23186,56.59132,9.27186,56.63132",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8514356149705: \"19588893-74d3-4a6f-8c8d-c8b97dbecef5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2623721
+        "gn:id":2623721,
+        "ovtr:id":"19588893-74d3-4a6f-8c8d-c8b97dbecef5"
     },
     "wof:country":"DK",
     "wof:geomhash":"2668f55dd67ec30552e566136cc517f7",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209682021,
-    "wof:lastmodified":1566721693,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bostrup",
     "wof:parent_id":1394014073,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"9.79111,55.79498,9.83111,55.83498",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8332021344950: \"6ff43f03-f3f1-40d6-8c8a-6c3db593f651\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615679
+        "gn:id":2615679,
+        "ovtr:id":"6ff43f03-f3f1-40d6-8c8a-6c3db593f651"
     },
     "wof:country":"DK",
     "wof:geomhash":"5619b98e9c840ba99b97e90ee3f1661e",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209992293,
-    "wof:lastmodified":1566721681,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ornstrup",
     "wof:parent_id":1394014083,
     "wof:placetype":"locality",

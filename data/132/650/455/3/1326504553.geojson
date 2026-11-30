@@ -27,6 +27,12 @@
     "lbl:bbox":"11.13187,54.74692,11.17187,54.78692",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8830567561480: \"8315eec0-d144-4b68-ac21-b9e7c7c930ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611721
+        "gn:id":2611721,
+        "ovtr:id":"8315eec0-d144-4b68-ac21-b9e7c7c930ba"
     },
     "wof:country":"DK",
     "wof:geomhash":"62e994df0eaabf1f6fe1e2da05ef2559",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326504553,
-    "wof:lastmodified":1566721479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tillitse",
     "wof:parent_id":1394013983,
     "wof:placetype":"locality",

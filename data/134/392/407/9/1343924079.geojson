@@ -27,6 +27,12 @@
     "lbl:bbox":"9.79278,56.47467,9.83278,56.51467",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8755051676917: \"aa208563-98b5-4149-9022-c6952aa07d6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2617375
+        "gn:id":2617375,
+        "ovtr:id":"aa208563-98b5-4149-9022-c6952aa07d6b"
     },
     "wof:country":"DK",
     "wof:geomhash":"a56516ceb04dcf6a183c92cf877a0bac",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343924079,
-    "wof:lastmodified":1566721529,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laesten",
     "wof:parent_id":1394013975,
     "wof:placetype":"locality",

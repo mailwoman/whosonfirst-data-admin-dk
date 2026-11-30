@@ -27,6 +27,12 @@
     "lbl:bbox":"10.32491,56.50972,10.36491,56.54972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8206028909718: \"8cebe113-bf5d-40c1-a396-d2b8af83dfce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611474
+        "gn:id":2611474,
+        "ovtr:id":"8cebe113-bf5d-40c1-a396-d2b8af83dfce"
     },
     "wof:country":"DK",
     "wof:geomhash":"0a0b5e0f5ce90fbf90c73878fca43667",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276405905,
-    "wof:lastmodified":1566721656,
+    "wof:lastmodified":1796066469,
     "wof:name":"Torslev",
     "wof:parent_id":1394014011,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"12.09416,55.87775,12.13416,55.91775",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8795383841846: \"976aae34-7d43-43e3-8298-f7d6118f0cee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612208
+        "gn:id":2612208,
+        "ovtr:id":"976aae34-7d43-43e3-8298-f7d6118f0cee"
     },
     "wof:country":"DK",
     "wof:geomhash":"7766a4724732e3665298e4849bc70f9a",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343233633,
-    "wof:lastmodified":1566721524,
+    "wof:lastmodified":1796066469,
     "wof:name":"Strolille",
     "wof:parent_id":1394014085,
     "wof:placetype":"locality",

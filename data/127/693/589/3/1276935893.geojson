@@ -27,6 +27,12 @@
     "lbl:bbox":"8.79429,55.27387,8.83429,55.31387",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8272018829165: \"c47f08a6-6768-43aa-a791-fec612137ad7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2619884
+        "gn:id":2619884,
+        "ovtr:id":"c47f08a6-6768-43aa-a791-fec612137ad7"
     },
     "wof:country":"DK",
     "wof:geomhash":"2648fe8d45bcfc1aea6b002e1454f1ed",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276935893,
-    "wof:lastmodified":1566721640,
+    "wof:lastmodified":1796066469,
     "wof:name":"Homvejle",
     "wof:parent_id":1394014103,
     "wof:placetype":"locality",

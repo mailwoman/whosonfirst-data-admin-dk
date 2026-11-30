@@ -27,6 +27,12 @@
     "lbl:bbox":"11.80254,54.90975,11.84254,54.94975",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8018551496369: \"59db95dd-825a-48ef-a642-0320ce95235b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616220
+        "gn:id":2616220,
+        "ovtr:id":"59db95dd-825a-48ef-a642-0320ce95235b"
     },
     "wof:country":"DK",
     "wof:geomhash":"c8fbfff729a4fb00dfbc92277a748445",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343323723,
-    "wof:lastmodified":1566721532,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norre Vedby",
     "wof:parent_id":1159297737,
     "wof:placetype":"locality",

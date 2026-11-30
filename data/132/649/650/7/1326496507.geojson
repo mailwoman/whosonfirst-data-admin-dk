@@ -27,6 +27,12 @@
     "lbl:bbox":"10.48421,56.45672,10.52421,56.49672",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8494689346227: \"c5c77c44-e08b-4ec4-b358-ae69842ba333\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616413
+        "gn:id":2616413,
+        "ovtr:id":"c5c77c44-e08b-4ec4-b358-ae69842ba333"
     },
     "wof:country":"DK",
     "wof:geomhash":"e7be8e3655c54eade7134b7a8e9e8011",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326496507,
-    "wof:lastmodified":1566721485,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norager",
     "wof:parent_id":1394014011,
     "wof:placetype":"locality",

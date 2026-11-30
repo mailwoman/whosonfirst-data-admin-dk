@@ -27,6 +27,12 @@
     "lbl:bbox":"11.39572,54.67337,11.43572,54.71337",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8272754243308: \"d41ea73c-2df5-4d3f-9a01-6d5422f783f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2614771
+        "gn:id":2614771,
+        "ovtr:id":"d41ea73c-2df5-4d3f-9a01-6d5422f783f8"
     },
     "wof:country":"DK",
     "wof:geomhash":"60b1b267a016dd95630b3d3eee558079",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226814023,
-    "wof:lastmodified":1566722330,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ringsebolle",
     "wof:parent_id":1394013983,
     "wof:placetype":"locality",

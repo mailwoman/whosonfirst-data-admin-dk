@@ -27,6 +27,12 @@
     "lbl:bbox":"9.60007,56.25401,9.64007,56.29401",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8730495232031: \"be1a8447-e9c5-4770-989c-59c023c057b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2621163
+        "gn:id":2621163,
+        "ovtr:id":"be1a8447-e9c5-4770-989c-59c023c057b0"
     },
     "wof:country":"DK",
     "wof:geomhash":"1d33640ae09f8854ab8013409e493ee5",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209190287,
-    "wof:lastmodified":1566721708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gronbaek",
     "wof:parent_id":1394014121,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"9.16441,55.84838,9.20441,55.88838",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819365982605: \"619f64ee-e186-4bcd-b5ac-2fcb476355bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2623754
+        "gn:id":2623754,
+        "ovtr:id":"619f64ee-e186-4bcd-b5ac-2fcb476355bc"
     },
     "wof:country":"DK",
     "wof:geomhash":"0fe009d291aed5827d404cdc640d9dd3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293256567,
-    "wof:lastmodified":1566721598,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bollund",
     "wof:parent_id":1394014101,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"11.95692,54.74955,11.99692,54.78955",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8032816338333: \"0b9eb8e7-d481-413c-ba5c-313e11901b93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613022
+        "gn:id":2613022,
+        "ovtr:id":"0b9eb8e7-d481-413c-ba5c-313e11901b93"
     },
     "wof:country":"DK",
     "wof:geomhash":"f5d9f2a0ec1c6ff1cdf6cbfa78606629",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1277138623,
-    "wof:lastmodified":1566721646,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sonder Kirkeby",
     "wof:parent_id":1159297737,
     "wof:placetype":"locality",

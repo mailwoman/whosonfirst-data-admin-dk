@@ -27,6 +27,12 @@
     "lbl:bbox":"10.23104,55.17638,10.27104,55.21638",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8185894091282: \"09595abf-5685-4511-95e6-7bb56b6446dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2610428
+        "gn:id":2610428,
+        "ovtr:id":"09595abf-5685-4511-95e6-7bb56b6446dc"
     },
     "wof:country":"DK",
     "wof:geomhash":"b852b178e248d7b3c059dda11af6e389",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226301745,
-    "wof:lastmodified":1566722362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vester Haesinge",
     "wof:parent_id":1394014055,
     "wof:placetype":"locality",

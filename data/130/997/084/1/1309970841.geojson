@@ -27,6 +27,12 @@
     "lbl:bbox":"11.46902,54.66398,11.50902,54.70398",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8309871491581: \"79d4112a-d697-4438-87c4-d98b8e790f4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2624509
+        "gn:id":2624509,
+        "ovtr:id":"79d4112a-d697-4438-87c4-d98b8e790f4f"
     },
     "wof:country":"DK",
     "wof:geomhash":"b76788c70f22f80fb77af74e1b2a4331",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1309970841,
-    "wof:lastmodified":1566722014,
+    "wof:lastmodified":1796066469,
     "wof:name":"Assenbolle",
     "wof:parent_id":1394013983,
     "wof:placetype":"locality",

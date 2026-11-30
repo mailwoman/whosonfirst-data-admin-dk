@@ -16,6 +16,12 @@
     "lbl:longitude":12.107276,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8355703034498: \"48ead58f-e88d-4ef0-88c5-33a9a3465c3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":29306159,
+        "ovtr:id":"48ead58f-e88d-4ef0-88c5-33a9a3465c3b",
         "qs_pg:id":974062
     },
     "wof:country":"DK",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1126044107,
-    "wof:lastmodified":1566722053,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ris\u00f8huse",
     "wof:parent_id":1394013999,
     "wof:placetype":"locality",

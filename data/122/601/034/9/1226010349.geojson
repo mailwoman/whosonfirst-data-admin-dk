@@ -27,6 +27,12 @@
     "lbl:bbox":"10.41295,57.22458,10.45295,57.26458",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8324829540444: \"ea4f0656-cc07-43e6-8c81-ae909d0cc659\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616812
+        "gn:id":2616812,
+        "ovtr:id":"ea4f0656-cc07-43e6-8c81-ae909d0cc659"
     },
     "wof:country":"DK",
     "wof:geomhash":"ccd97b7842270dbb142e1b0ed600bf1d",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226010349,
-    "wof:lastmodified":1566722365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Molholt",
     "wof:parent_id":1394014001,
     "wof:placetype":"locality",

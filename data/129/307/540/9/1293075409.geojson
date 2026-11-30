@@ -27,6 +27,12 @@
     "lbl:bbox":"12.1247,55.37484,12.1647,55.41484",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860485187794: \"2bd193a0-2ae8-4f56-8319-446abdc49532\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611768
+        "gn:id":2611768,
+        "ovtr:id":"2bd193a0-2ae8-4f56-8319-446abdc49532"
     },
     "wof:country":"DK",
     "wof:geomhash":"642d33c8d76520212f21840983a6de5e",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293075409,
-    "wof:lastmodified":1566721584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tessebolle",
     "wof:parent_id":1394014027,
     "wof:placetype":"locality",

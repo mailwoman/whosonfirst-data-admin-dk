@@ -27,6 +27,12 @@
     "lbl:bbox":"9.99065,56.826,10.03065,56.866",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8282056965707: \"a51d66dd-1cbc-4a70-8340-082701d39e8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612445
+        "gn:id":2612445,
+        "ovtr:id":"a51d66dd-1cbc-4a70-8340-082701d39e8b"
     },
     "wof:country":"DK",
     "wof:geomhash":"ebfdf9f08ba2346426f035b5b1242ced",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276630279,
-    "wof:lastmodified":1566721666,
+    "wof:lastmodified":1796066469,
     "wof:name":"Store Brondum",
     "wof:parent_id":1394014079,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"11.65622,55.27185,11.69622,55.31185",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345399713645: \"02796e3b-c607-4cc7-b274-bbd3d42155be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2620117
+        "gn:id":2620117,
+        "ovtr:id":"02796e3b-c607-4cc7-b274-bbd3d42155be"
     },
     "wof:country":"DK",
     "wof:geomhash":"a1641591aa469af7b33c11d83d20bbf2",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326691887,
-    "wof:lastmodified":1566721474,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hollose",
     "wof:parent_id":1394013979,
     "wof:placetype":"locality",

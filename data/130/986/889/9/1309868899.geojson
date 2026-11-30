@@ -27,6 +27,12 @@
     "lbl:bbox":"9.97327,56.14496,10.01327,56.18496",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860746566679: \"98a5346f-c3b3-4566-961b-dba8c35284c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2619855
+        "gn:id":2619855,
+        "ovtr:id":"98a5346f-c3b3-4566-961b-dba8c35284c9"
     },
     "wof:country":"DK",
     "wof:geomhash":"bc5860c357382089aa7d4634b9798a41",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1309868899,
-    "wof:lastmodified":1566722026,
+    "wof:lastmodified":1796066469,
     "wof:name":"Horslev",
     "wof:parent_id":1394013977,
     "wof:placetype":"locality",

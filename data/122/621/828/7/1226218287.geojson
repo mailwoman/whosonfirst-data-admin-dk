@@ -27,6 +27,12 @@
     "lbl:bbox":"8.96467,56.06256,9.00467,56.10256",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281248185650: \"d46b1d65-e056-4f55-b77f-09fea8facf69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613537
+        "gn:id":2613537,
+        "ovtr:id":"d46b1d65-e056-4f55-b77f-09fea8facf69"
     },
     "wof:country":"DK",
     "wof:geomhash":"359303523f7e79f1035642267954d94a",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226218287,
-    "wof:lastmodified":1566722334,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skaerbaek",
     "wof:parent_id":1159297725,
     "wof:placetype":"locality",

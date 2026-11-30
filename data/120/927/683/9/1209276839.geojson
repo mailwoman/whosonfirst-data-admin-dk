@@ -27,6 +27,12 @@
     "lbl:bbox":"10.2491,57.34517,10.2891,57.38517",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8293356042515: \"12329af2-c4a2-4b37-9982-aef460991a55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613148
+        "gn:id":2613148,
+        "ovtr:id":"12329af2-c4a2-4b37-9982-aef460991a55"
     },
     "wof:country":"DK",
     "wof:geomhash":"34d4875e814e41c6bb0a720b0f2cef06",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209276839,
-    "wof:lastmodified":1566721703,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soholt",
     "wof:parent_id":1394014001,
     "wof:placetype":"locality",

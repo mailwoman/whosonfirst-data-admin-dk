@@ -27,6 +27,12 @@
     "lbl:bbox":"8.69219,55.2078,8.73219,55.2478",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8740339528531: \"009df165-11e5-4029-bf07-be888fce2a7c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2618281
+        "gn:id":2618281,
+        "ovtr:id":"009df165-11e5-4029-bf07-be888fce2a7c"
     },
     "wof:country":"DK",
     "wof:geomhash":"ca82a0f5b2e126fc41af364a17fd03a8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293266293,
-    "wof:lastmodified":1566721618,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaerbolling",
     "wof:parent_id":1394014091,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"9.6868,54.86694,9.7268,54.90694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8542651072631: \"2d187923-4514-48bc-a6bd-d329ab38ae52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3232916
+        "gn:id":3232916,
+        "ovtr:id":"2d187923-4514-48bc-a6bd-d329ab38ae52"
     },
     "wof:country":"DK",
     "wof:geomhash":"8f3977752d197bd23104d1075e8d61ca",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360249265,
-    "wof:lastmodified":1566721778,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rendelob",
     "wof:parent_id":1394014049,
     "wof:placetype":"locality",

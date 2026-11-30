@@ -27,6 +27,12 @@
     "lbl:bbox":"9.54607,56.77373,9.58607,56.81373",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221651536133: \"4c4c08c1-ff7b-40e4-9bb0-c03a88ddf2e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613959
+        "gn:id":2613959,
+        "ovtr:id":"4c4c08c1-ff7b-40e4-9bb0-c03a88ddf2e2"
     },
     "wof:country":"DK",
     "wof:geomhash":"4c1549dd57a0505b8b46b5eb79b47171",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1327196465,
-    "wof:lastmodified":1566721498,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sjostrup",
     "wof:parent_id":1159297741,
     "wof:placetype":"locality",

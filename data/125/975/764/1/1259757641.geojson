@@ -27,6 +27,12 @@
     "lbl:bbox":"11.2408,55.38059,11.2808,55.42059",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8517266443030: \"12db7f16-1cc6-44d9-9c65-be828a6e669c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616049
+        "gn:id":2616049,
+        "ovtr:id":"12db7f16-1cc6-44d9-9c65-be828a6e669c"
     },
     "wof:country":"DK",
     "wof:geomhash":"20dff48f42a031a3b6e90083eccc1ea3",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259757641,
-    "wof:lastmodified":1566722326,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naesby ved Stranden",
     "wof:parent_id":1394013981,
     "wof:placetype":"locality",

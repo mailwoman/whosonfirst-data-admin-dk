@@ -27,6 +27,12 @@
     "lbl:bbox":"9.23975,57.02693,9.27975,57.06693",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8333693260786: \"a81f8692-c0a8-4e4a-91cf-06189135315f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615629
+        "gn:id":2615629,
+        "ovtr:id":"a81f8692-c0a8-4e4a-91cf-06189135315f"
     },
     "wof:country":"DK",
     "wof:geomhash":"d00f8d28def7ca5680ba7095e5cdb283",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1344232211,
-    "wof:lastmodified":1566721520,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oslev",
     "wof:parent_id":1394014003,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"9.73719,55.59925,9.77719,55.63925",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221803103373: \"8604da4b-3c4e-4c1b-8dd8-af5f00d834f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11257146
+        "gn:id":11257146,
+        "ovtr:id":"8604da4b-3c4e-4c1b-8dd8-af5f00d834f9"
     },
     "wof:country":"DK",
     "wof:geomhash":"5c027a4fafea302f91385c839e55d597",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326688979,
-    "wof:lastmodified":1566721479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bogeskov",
     "wof:parent_id":1394014037,
     "wof:placetype":"locality",

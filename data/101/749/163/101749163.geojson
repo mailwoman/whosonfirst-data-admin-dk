@@ -15,6 +15,20 @@
     "lbl:longitude":10.178555,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101749163 name=Capital of Jutland language=eng privateuse=colloquial: \"These are slogans and nicknames stored as English names, not names anyone types to find the city.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101749163 name=City of Smiles language=eng privateuse=colloquial: \"These are slogans and nicknames stored as English names, not names anyone types to find the city.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101749163 name=The world's smallest big city language=eng privateuse=colloquial: \"These are slogans and nicknames stored as English names, not names anyone types to find the city.\"",
+            "property":"name:eng_x_colloquial"
+        }
+    ],
     "mps:latitude":56.142797,
     "mps:longitude":10.178555,
     "mz:hierarchy_label":1,
@@ -97,11 +111,6 @@
     ],
     "name:ell_x_variant":[
         "\u038f\u03c1\u03c7\u03bf\u03c5\u03c2"
-    ],
-    "name:eng_x_colloquial":[
-        "Capital of Jutland",
-        "City of Smiles",
-        "The world's smallest big city"
     ],
     "name:eng_x_preferred":[
         "Aarhus"
@@ -554,7 +563,7 @@
         }
     ],
     "wof:id":101749163,
-    "wof:lastmodified":1690874757,
+    "wof:lastmodified":1796066469,
     "wof:megacity":0,
     "wof:name":"\u00c5rhus",
     "wof:parent_id":1394013977,

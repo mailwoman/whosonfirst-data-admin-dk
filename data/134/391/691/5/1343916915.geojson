@@ -27,6 +27,12 @@
     "lbl:bbox":"9.25637,55.60239,9.29637,55.64239",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758504985042: \"4c5d7598-eb5a-43c0-88ee-ce43d9f1f0c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2623766
+        "gn:id":2623766,
+        "ovtr:id":"4c5d7598-eb5a-43c0-88ee-ce43d9f1f0c2"
     },
     "wof:country":"DK",
     "wof:geomhash":"9309d8ccc43c9709f75e16b96f021b5c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343916915,
-    "wof:lastmodified":1566721507,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bogvad",
     "wof:parent_id":1394014101,
     "wof:placetype":"locality",

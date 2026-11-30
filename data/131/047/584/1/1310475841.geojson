@@ -27,6 +27,12 @@
     "lbl:bbox":"10.40863,55.07224,10.44863,55.11224",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671305796371: \"691b2d45-1ee5-48f9-a848-965beb914233\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612235
+        "gn:id":2612235,
+        "ovtr:id":"691b2d45-1ee5-48f9-a848-965beb914233"
     },
     "wof:country":"DK",
     "wof:geomhash":"f5cd931e8a083b12d76dd01b8e0d3dd9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310475841,
-    "wof:lastmodified":1566721750,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staereby",
     "wof:parent_id":1394014043,
     "wof:placetype":"locality",

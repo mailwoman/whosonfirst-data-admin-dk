@@ -27,6 +27,12 @@
     "lbl:bbox":"10.76487,54.95053,10.80487,54.99053",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8172702922833: \"bb5850e3-715f-4866-a5ae-5c36458465ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2618777
+        "gn:id":2618777,
+        "ovtr:id":"bb5850e3-715f-4866-a5ae-5c36458465ce"
     },
     "wof:country":"DK",
     "wof:geomhash":"724243407ee171d25a0fe69bd070d315",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343434957,
-    "wof:lastmodified":1566721550,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klavsebolle",
     "wof:parent_id":1394013991,
     "wof:placetype":"locality",

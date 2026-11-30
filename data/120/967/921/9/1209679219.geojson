@@ -27,6 +27,12 @@
     "lbl:bbox":"12.00827,55.96788,12.04827,56.00788",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8613638838607: \"f0291ef1-9d09-47c7-85d2-10451caa2435\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2610200
+        "gn:id":2610200,
+        "ovtr:id":"f0291ef1-9d09-47c7-85d2-10451caa2435"
     },
     "wof:country":"DK",
     "wof:geomhash":"2944dce6bebf7db9ac348fe961dd746d",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209679219,
-    "wof:lastmodified":1566721697,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vinderod",
     "wof:parent_id":1159297739,
     "wof:placetype":"locality",

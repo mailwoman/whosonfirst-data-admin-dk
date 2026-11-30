@@ -27,6 +27,12 @@
     "lbl:bbox":"9.05187,55.82588,9.09187,55.86588",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8248019203148: \"74cdefaa-d440-41da-baa0-54240961892b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615778
+        "gn:id":2615778,
+        "ovtr:id":"74cdefaa-d440-41da-baa0-54240961892b"
     },
     "wof:country":"DK",
     "wof:geomhash":"b3785bed9a6720cc0373f07c13e6ad42",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259648081,
-    "wof:lastmodified":1566722304,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ogelund",
     "wof:parent_id":1394014101,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"11.74397,55.58038,11.78397,55.62038",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8789732811359: \"f27cb3ab-f4f0-4123-b91f-245cf17be3f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616339
+        "gn:id":2616339,
+        "ovtr:id":"f27cb3ab-f4f0-4123-b91f-245cf17be3f0"
     },
     "wof:country":"DK",
     "wof:geomhash":"68c1358de4e664c30d522dc3aed0f7e5",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293165741,
-    "wof:lastmodified":1566721610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norre Eskilstrup",
     "wof:parent_id":1159297717,
     "wof:placetype":"locality",

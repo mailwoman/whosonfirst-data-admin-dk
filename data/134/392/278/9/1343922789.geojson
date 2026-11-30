@@ -27,6 +27,12 @@
     "lbl:bbox":"11.68825,55.29796,11.72825,55.33796",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8183973449155: \"f20c1c8e-6968-4335-ae39-57669922ec1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611240
+        "gn:id":2611240,
+        "ovtr:id":"f20c1c8e-6968-4335-ae39-57669922ec1b"
     },
     "wof:country":"DK",
     "wof:geomhash":"eb4ae03319f3c2c7a6b33292331b86c5",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343922789,
-    "wof:lastmodified":1566721530,
+    "wof:lastmodified":1796066469,
     "wof:name":"Traellose",
     "wof:parent_id":1394013979,
     "wof:placetype":"locality",

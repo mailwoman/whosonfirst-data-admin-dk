@@ -27,6 +27,12 @@
     "lbl:bbox":"9.08036,55.39993,9.12036,55.43993",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8868185484539: \"4f1e5ead-62be-4c2b-bbcc-830775d83f2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2618420
+        "gn:id":2618420,
+        "ovtr:id":"4f1e5ead-62be-4c2b-bbcc-830775d83f2a"
     },
     "wof:country":"DK",
     "wof:geomhash":"2301952ab6e9b1636ee23a61d51a3d50",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243027187,
-    "wof:lastmodified":1566722287,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kobenhoved",
     "wof:parent_id":1159297751,
     "wof:placetype":"locality",

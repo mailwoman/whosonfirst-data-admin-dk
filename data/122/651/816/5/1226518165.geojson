@@ -27,6 +27,12 @@
     "lbl:bbox":"9.66512,56.31814,9.70512,56.35814",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8678006323042: \"b157b6da-a085-4ff6-a861-709f87fdff32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616425
+        "gn:id":2616425,
+        "ovtr:id":"b157b6da-a085-4ff6-a861-709f87fdff32"
     },
     "wof:country":"DK",
     "wof:geomhash":"f629ae0fa077d5bec50c3dfe45965e46",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226518165,
-    "wof:lastmodified":1566722341,
+    "wof:lastmodified":1796066469,
     "wof:name":"Noddelund",
     "wof:parent_id":1394014051,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"10.13316,55.47403,10.17316,55.51403",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8538336978058: \"b81893a1-0463-4694-8ed3-79fc2aba2bbd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613066
+        "gn:id":2613066,
+        "ovtr:id":"b81893a1-0463-4694-8ed3-79fc2aba2bbd"
     },
     "wof:country":"DK",
     "wof:geomhash":"2034b1c6679ea42666b74f85b87530cc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310575183,
-    "wof:lastmodified":1566721771,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sonder Esterbolle",
     "wof:parent_id":1394014053,
     "wof:placetype":"locality",

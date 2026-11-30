@@ -27,6 +27,12 @@
     "lbl:bbox":"10.08528,57.17205,10.12528,57.21205",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8495671265855: \"1bda1068-1723-4e4d-a04b-ef1b3a9e6f74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615642
+        "gn:id":2615642,
+        "ovtr:id":"1bda1068-1723-4e4d-a04b-ef1b3a9e6f74"
     },
     "wof:country":"DK",
     "wof:geomhash":"1c766cf11777fd373d7c68e3b04984f5",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1309881017,
-    "wof:lastmodified":1566722026,
+    "wof:lastmodified":1796066469,
     "wof:name":"Orum",
     "wof:parent_id":1159297753,
     "wof:placetype":"locality",

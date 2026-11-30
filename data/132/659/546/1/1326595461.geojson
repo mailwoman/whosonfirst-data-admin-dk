@@ -27,6 +27,12 @@
     "lbl:bbox":"10.23844,56.90611,10.27844,56.94611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867549726103: \"f1702c1d-d00a-40c3-8af4-33184f0da37f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3229083
+        "gn:id":3229083,
+        "ovtr:id":"f1702c1d-d00a-40c3-8af4-33184f0da37f"
     },
     "wof:country":"DK",
     "wof:geomhash":"0952e0ec343f63455b5b982a5332b792",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326595461,
-    "wof:lastmodified":1566721478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hjornet",
     "wof:parent_id":1159297743,
     "wof:placetype":"locality",

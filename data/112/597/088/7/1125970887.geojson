@@ -16,6 +16,12 @@
     "lbl:longitude":10.035066,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8651732788386: \"2b085e15-c608-4815-84e1-03dacc4858cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":29306425,
+        "ovtr:id":"2b085e15-c608-4815-84e1-03dacc4858cb",
         "qs_pg:id":991958
     },
     "wof:country":"DK",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1125970887,
-    "wof:lastmodified":1566722086,
+    "wof:lastmodified":1796066469,
     "wof:name":"\u00d8ver S\u00f8nderby",
     "wof:parent_id":1394014087,
     "wof:placetype":"locality",

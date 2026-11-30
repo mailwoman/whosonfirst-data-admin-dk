@@ -27,6 +27,12 @@
     "lbl:bbox":"12.09029,55.39239,12.13029,55.43239",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8920008874252: \"679a79fe-bac9-42e0-9b58-a11cf04fe85d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -117,7 +123,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613137
+        "gn:id":2613137,
+        "ovtr:id":"679a79fe-bac9-42e0-9b58-a11cf04fe85d"
     },
     "wof:country":"DK",
     "wof:geomhash":"919a026ec0d0c17bf5100d27e2d3b3d7",
@@ -131,7 +138,7 @@
         }
     ],
     "wof:id":1310266607,
-    "wof:lastmodified":1566721766,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sollerup",
     "wof:parent_id":1394014027,
     "wof:placetype":"locality",

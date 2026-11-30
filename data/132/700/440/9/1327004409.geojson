@@ -27,6 +27,12 @@
     "lbl:bbox":"11.86746,55.20778,11.90746,55.24778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8219089052008: \"f6c46110-6d27-449c-8270-3df803a0e12c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616225
+        "gn:id":2616225,
+        "ovtr:id":"f6c46110-6d27-449c-8270-3df803a0e12c"
     },
     "wof:country":"DK",
     "wof:geomhash":"bc252eacdb51a7a056a3aeecd96254d7",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1327004409,
-    "wof:lastmodified":1566721467,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norre Tvede",
     "wof:parent_id":1394013979,
     "wof:placetype":"locality",

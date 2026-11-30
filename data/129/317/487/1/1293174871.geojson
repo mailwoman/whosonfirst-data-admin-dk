@@ -27,6 +27,12 @@
     "lbl:bbox":"10.70932,55.3345,10.74932,55.3745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250238127528: \"e89b0497-4dea-49e8-a0ff-0a1e0ae822bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2624409
+        "gn:id":2624409,
+        "ovtr:id":"e89b0497-4dea-49e8-a0ff-0a1e0ae822bc"
     },
     "wof:country":"DK",
     "wof:geomhash":"d1e9116b17fb838980f3446debd07fe5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293174871,
-    "wof:lastmodified":1566721617,
+    "wof:lastmodified":1796066469,
     "wof:name":"Avnslev",
     "wof:parent_id":1394014139,
     "wof:placetype":"locality",

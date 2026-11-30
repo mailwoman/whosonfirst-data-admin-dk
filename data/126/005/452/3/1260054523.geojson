@@ -27,6 +27,12 @@
     "lbl:bbox":"12.06521,55.53271,12.10521,55.57271",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8285552418177: \"2d7caeb5-069e-4b32-9c19-7fde7de9c158\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615014
+        "gn:id":2615014,
+        "ovtr:id":"2d7caeb5-069e-4b32-9c19-7fde7de9c158"
     },
     "wof:country":"DK",
     "wof:geomhash":"58345a66d9b02a475c74933aff54b7f9",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1260054523,
-    "wof:lastmodified":1566721744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ramsolille",
     "wof:parent_id":1394013999,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"8.73615,55.51928,8.77615,55.55928",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8974319275855: \"b99648fa-cde1-4177-b437-ee3b97b3b11d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2621188
+        "gn:id":2621188,
+        "ovtr:id":"b99648fa-cde1-4177-b437-ee3b97b3b11d"
     },
     "wof:country":"DK",
     "wof:geomhash":"be9b32a4de787da4d33d4dbb9b3c8935",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1292974897,
-    "wof:lastmodified":1566721609,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grisbaek",
     "wof:parent_id":1394014103,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"9.38812,57.02206,9.42812,57.06206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8340359825580: \"5f7d3b83-3b74-4615-a53f-60c1ff620b89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2620063
+        "gn:id":2620063,
+        "ovtr:id":"5f7d3b83-3b74-4615-a53f-60c1ff620b89"
     },
     "wof:country":"DK",
     "wof:geomhash":"212f1d5544a73e0259379bc46f54bdf2",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209390019,
-    "wof:lastmodified":1566721674,
+    "wof:lastmodified":1796066469,
     "wof:name":"Holmso",
     "wof:parent_id":1394014003,
     "wof:placetype":"locality",

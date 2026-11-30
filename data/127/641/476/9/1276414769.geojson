@@ -27,6 +27,12 @@
     "lbl:bbox":"11.64907,55.63178,11.68907,55.67178",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8979746449209: \"f4d36559-6de7-4b3f-87ef-8a7e9d32a419\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2618113
+        "gn:id":2618113,
+        "ovtr:id":"f4d36559-6de7-4b3f-87ef-8a7e9d32a419"
     },
     "wof:country":"DK",
     "wof:geomhash":"fe3af90a8c68975d856067e201edc7b0",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276414769,
-    "wof:lastmodified":1566721658,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kvanlose",
     "wof:parent_id":1159297717,
     "wof:placetype":"locality",

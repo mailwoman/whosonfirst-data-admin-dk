@@ -27,6 +27,12 @@
     "lbl:bbox":"10.23221,55.416,10.27221,55.456",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8470461112965: \"57dcd151-d00c-4238-a4a8-6392aecbca6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611187
+        "gn:id":2611187,
+        "ovtr:id":"57dcd151-d00c-4238-a4a8-6392aecbca6d"
     },
     "wof:country":"DK",
     "wof:geomhash":"6b1fdb4b29da79a6f443932a7081c726",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242838717,
-    "wof:lastmodified":1566722290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trostrup",
     "wof:parent_id":1394014029,
     "wof:placetype":"locality",

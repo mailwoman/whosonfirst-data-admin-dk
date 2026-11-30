@@ -27,6 +27,12 @@
     "lbl:bbox":"10.76641,54.85158,10.80641,54.89158",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984463307692: \"4e7b3104-9603-4995-97da-7c3682e83373\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2619419
+        "gn:id":2619419,
+        "ovtr:id":"4e7b3104-9603-4995-97da-7c3682e83373"
     },
     "wof:country":"DK",
     "wof:geomhash":"2cde42b806d195a09b41a67316d7a094",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1192992421,
-    "wof:lastmodified":1566721722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Illebolle",
     "wof:parent_id":1394013991,
     "wof:placetype":"locality",

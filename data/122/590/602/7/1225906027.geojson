@@ -27,6 +27,12 @@
     "lbl:bbox":"11.34894,55.20641,11.38894,55.24641",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8731276509618: \"8f908d26-7e3c-4747-84e0-a743a0bdd4de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2610658
+        "gn:id":2610658,
+        "ovtr:id":"8f908d26-7e3c-4747-84e0-a743a0bdd4de"
     },
     "wof:country":"DK",
     "wof:geomhash":"26548dab86d651fad5e77eec3276302f",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1225906027,
-    "wof:lastmodified":1566722350,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vedskolle",
     "wof:parent_id":1394013981,
     "wof:placetype":"locality",

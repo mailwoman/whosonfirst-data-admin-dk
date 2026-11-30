@@ -27,6 +27,12 @@
     "lbl:bbox":"10.29358,56.57573,10.33358,56.61573",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463924265836: \"20c74383-edf0-4f1b-9bb6-8b4bb55eeb38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611004
+        "gn:id":2611004,
+        "ovtr:id":"20c74383-edf0-4f1b-9bb6-8b4bb55eeb38"
     },
     "wof:country":"DK",
     "wof:geomhash":"15b2a00744d509c494bd4eb1c0eac91f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1277143171,
-    "wof:lastmodified":1566721647,
+    "wof:lastmodified":1796066469,
     "wof:name":"Udbyhoj",
     "wof:parent_id":1394014011,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"12.21349,54.94658,12.25349,54.98658",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583380930687: \"8a10f595-149b-4040-a4a6-0da3740dc06a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611625
+        "gn:id":2611625,
+        "ovtr:id":"8a10f595-149b-4040-a4a6-0da3740dc06a"
     },
     "wof:country":"DK",
     "wof:geomhash":"84da4f51c45201ea8d03dd74c8f74fa3",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226504267,
-    "wof:lastmodified":1566722346,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tjornemarke",
     "wof:parent_id":1394013993,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"9.72751,56.55685,9.76751,56.59685",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8643515608827: \"9fb9852c-6ac2-4a58-a3cb-d8bdd9c98b17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615799
+        "gn:id":2615799,
+        "ovtr:id":"9fb9852c-6ac2-4a58-a3cb-d8bdd9c98b17"
     },
     "wof:country":"DK",
     "wof:geomhash":"73c178cff4b24e71af4c8f60456e39c6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343933007,
-    "wof:lastmodified":1566721532,
+    "wof:lastmodified":1796066469,
     "wof:name":"Onsild Stationsby",
     "wof:parent_id":1394014035,
     "wof:placetype":"locality",

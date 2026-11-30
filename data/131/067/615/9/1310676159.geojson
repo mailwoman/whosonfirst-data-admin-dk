@@ -27,6 +27,12 @@
     "lbl:bbox":"9.66532,57.23828,9.70532,57.27828",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8297231324940: \"205bfe56-ecbb-46aa-9e73-2964286eb0cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615434
+        "gn:id":2615434,
+        "ovtr:id":"205bfe56-ecbb-46aa-9e73-2964286eb0cf"
     },
     "wof:country":"DK",
     "wof:geomhash":"ecec875279415ecaaf63eeb57a5cc154",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1310676159,
-    "wof:lastmodified":1566721776,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostrup",
     "wof:parent_id":1394014003,
     "wof:placetype":"locality",

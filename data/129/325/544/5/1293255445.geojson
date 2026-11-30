@@ -27,6 +27,12 @@
     "lbl:bbox":"8.58449,56.2951,8.62449,56.3351",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8605414018396: \"859c16fd-14af-45f6-9ad8-265ae59e3413\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616335
+        "gn:id":2616335,
+        "ovtr:id":"859c16fd-14af-45f6-9ad8-265ae59e3413"
     },
     "wof:country":"DK",
     "wof:geomhash":"9bc3bc44e3512158af058fec240eaafc",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293255445,
-    "wof:lastmodified":1566721599,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norre Felding",
     "wof:parent_id":1394014015,
     "wof:placetype":"locality",

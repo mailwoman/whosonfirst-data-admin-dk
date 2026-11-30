@@ -27,6 +27,12 @@
     "lbl:bbox":"8.62543,55.45213,8.66543,55.49213",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8881958524363: \"af816d07-5f0b-4268-8707-c2865eec3bec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611508
+        "gn:id":2611508,
+        "ovtr:id":"af816d07-5f0b-4268-8707-c2865eec3bec"
     },
     "wof:country":"DK",
     "wof:geomhash":"ab914f7127cda4c7db01dd73043baff8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326994567,
-    "wof:lastmodified":1566721494,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tommerby",
     "wof:parent_id":1394014103,
     "wof:placetype":"locality",

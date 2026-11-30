@@ -27,6 +27,12 @@
     "lbl:bbox":"8.23301,55.59309,8.27301,55.63309",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8857553768812: \"36622d1d-969a-49e6-a798-f43f670d56a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613675
+        "gn:id":2613675,
+        "ovtr:id":"36622d1d-969a-49e6-a798-f43f670d56a9"
     },
     "wof:country":"DK",
     "wof:geomhash":"58fa02b0f157b24dee6a155e76b07803",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209890149,
-    "wof:lastmodified":1566721707,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skodstrup",
     "wof:parent_id":1394014031,
     "wof:placetype":"locality",

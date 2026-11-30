@@ -27,6 +27,12 @@
     "lbl:bbox":"9.53782,55.7629,9.57782,55.8029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8245812867607: \"70363aea-2a83-4ba3-b5f2-7cb3cae5697f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2610948
+        "gn:id":2610948,
+        "ovtr:id":"70363aea-2a83-4ba3-b5f2-7cb3cae5697f"
     },
     "wof:country":"DK",
     "wof:geomhash":"a9357b983ef24f562535bc0ebc17073c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1260055993,
-    "wof:lastmodified":1566721744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ulkaer",
     "wof:parent_id":1394014087,
     "wof:placetype":"locality",

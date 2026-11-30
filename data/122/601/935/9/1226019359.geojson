@@ -27,6 +27,12 @@
     "lbl:bbox":"11.95092,54.89683,11.99092,54.93683",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8019882880114: \"26d718e9-6fc6-4396-91be-f927c3bc45eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612853
+        "gn:id":2612853,
+        "ovtr:id":"26d718e9-6fc6-4396-91be-f927c3bc45eb"
     },
     "wof:country":"DK",
     "wof:geomhash":"265dfb71c8cc64a1cfdbf6734233184b",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226019359,
-    "wof:lastmodified":1566722364,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sortso",
     "wof:parent_id":1159297737,
     "wof:placetype":"locality",

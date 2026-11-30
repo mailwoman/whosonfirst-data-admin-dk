@@ -27,6 +27,12 @@
     "lbl:bbox":"9.72835,56.63117,9.76835,56.67117",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8683769331847: \"80aa6acd-6e45-4ab6-a097-31bf01ce4c45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2619870
+        "gn:id":2619870,
+        "ovtr:id":"80aa6acd-6e45-4ab6-a097-31bf01ce4c45"
     },
     "wof:country":"DK",
     "wof:geomhash":"3e28348b9e23856fd479092d7ca5e942",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1193253601,
-    "wof:lastmodified":1566721719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Horby",
     "wof:parent_id":1394014035,
     "wof:placetype":"locality",

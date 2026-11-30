@@ -16,6 +16,13 @@
     "lbl:longitude":12.38803,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2621356: \"Glostrup\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2621356"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -141,6 +148,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":2621356,
         "gp:id":553571,
         "qs_pg:id":1059281,
         "wd:id":"Q3226599"
@@ -158,7 +166,7 @@
         }
     ],
     "wof:id":1126048817,
-    "wof:lastmodified":1690874787,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glostrup",
     "wof:parent_id":1394014119,
     "wof:placetype":"locality",

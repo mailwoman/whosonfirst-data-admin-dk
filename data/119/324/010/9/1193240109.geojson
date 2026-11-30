@@ -27,6 +27,12 @@
     "lbl:bbox":"12.1448,55.48004,12.1848,55.52004",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8407067961776: \"8748454f-d4a6-46b7-a9aa-0cb9f060d085\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615739
+        "gn:id":2615739,
+        "ovtr:id":"8748454f-d4a6-46b7-a9aa-0cb9f060d085"
     },
     "wof:country":"DK",
     "wof:geomhash":"4ae43232db2ac54beb4b41d9b9e579eb",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1193240109,
-    "wof:lastmodified":1566721716,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olsemagle",
     "wof:parent_id":1394014027,
     "wof:placetype":"locality",

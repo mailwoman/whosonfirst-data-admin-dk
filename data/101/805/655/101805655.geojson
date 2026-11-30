@@ -29,6 +29,13 @@
     "lbl:longitude":8.943268,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2620425: \"Herning\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2620425"
+        }
+    ],
     "mps:latitude":56.141957,
     "mps:longitude":8.943268,
     "mz:hierarchy_label":1,
@@ -265,7 +272,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2620547,
+        "gn:id":2620425,
         "gp:id":554015,
         "qs_pg:id":402316,
         "wd:id":"Q27393",
@@ -294,7 +301,7 @@
         }
     ],
     "wof:id":101805655,
-    "wof:lastmodified":1706239501,
+    "wof:lastmodified":1796066469,
     "wof:name":"Herning",
     "wof:parent_id":1159297725,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"8.55263,56.60853,8.59263,56.64853",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8037559712669: \"5c83ea15-d828-4113-97b9-b6ef428bd1a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2620519
+        "gn:id":2620519,
+        "ovtr:id":"5c83ea15-d828-4113-97b9-b6ef428bd1a2"
     },
     "wof:country":"DK",
     "wof:geomhash":"e1bb246a00318e341738e607a789e9ea",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276294935,
-    "wof:lastmodified":1566721634,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hellerod",
     "wof:parent_id":1394014047,
     "wof:placetype":"locality",

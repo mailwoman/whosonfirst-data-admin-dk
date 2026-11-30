@@ -27,6 +27,12 @@
     "lbl:bbox":"9.8982,55.96342,9.9382,56.00342",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756746178734: \"f7497109-6b49-4624-88be-0719b6c63150\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2623320
+        "gn:id":2623320,
+        "ovtr:id":"f7497109-6b49-4624-88be-0719b6c63150"
     },
     "wof:country":"DK",
     "wof:geomhash":"f36556e77ea85dc2b732ca91aa1c3733",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343324989,
-    "wof:lastmodified":1566721531,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brorup",
     "wof:parent_id":1159297721,
     "wof:placetype":"locality",

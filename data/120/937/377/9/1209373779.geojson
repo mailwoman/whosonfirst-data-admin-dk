@@ -27,6 +27,12 @@
     "lbl:bbox":"9.87494,55.22445,9.91494,55.26445",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8129847782664: \"9b43ee69-04ec-41c0-91aa-000e799bfba7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611427
+        "gn:id":2611427,
+        "ovtr:id":"9b43ee69-04ec-41c0-91aa-000e799bfba7"
     },
     "wof:country":"DK",
     "wof:geomhash":"e29fba09ec0504164ead9ee0c9d0b26a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209373779,
-    "wof:lastmodified":1566721679,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toro Huse",
     "wof:parent_id":1394014071,
     "wof:placetype":"locality",

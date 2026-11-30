@@ -27,6 +27,12 @@
     "lbl:bbox":"11.6462,54.83045,11.6862,54.87045",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8310811144315: \"7de9fff0-1226-4d5c-95b3-7c3601e1f93d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2619171
+        "gn:id":2619171,
+        "ovtr:id":"7de9fff0-1226-4d5c-95b3-7c3601e1f93d"
     },
     "wof:country":"DK",
     "wof:geomhash":"e7ab260d3eac2820cc3e0c962c476d3a",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326594745,
-    "wof:lastmodified":1566721478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kallo",
     "wof:parent_id":1159297737,
     "wof:placetype":"locality",

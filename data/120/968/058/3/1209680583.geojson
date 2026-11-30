@@ -27,6 +27,12 @@
     "lbl:bbox":"11.31918,55.49144,11.35918,55.53144",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8395792183464: \"6844845d-017a-43b8-8dc0-d1b9ff07bf22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611626
+        "gn:id":2611626,
+        "ovtr:id":"6844845d-017a-43b8-8dc0-d1b9ff07bf22"
     },
     "wof:country":"DK",
     "wof:geomhash":"a08d912d11d8235b0ca390cd67a032d7",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209680583,
-    "wof:lastmodified":1566721694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tjornelunde",
     "wof:parent_id":1394013985,
     "wof:placetype":"locality",

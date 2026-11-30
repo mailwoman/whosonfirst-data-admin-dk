@@ -27,6 +27,12 @@
     "lbl:bbox":"8.84896,55.24285,8.88896,55.28285",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8654743064780: \"a5a2eec7-a6d5-4b7c-be50-1dce2fd7cc36\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2622129
+        "gn:id":2622129,
+        "ovtr:id":"a5a2eec7-a6d5-4b7c-be50-1dce2fd7cc36"
     },
     "wof:country":"DK",
     "wof:geomhash":"a494223bca9b6ab111e2b86c99944346",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343635453,
-    "wof:lastmodified":1566721515,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fjaersted",
     "wof:parent_id":1394014103,
     "wof:placetype":"locality",

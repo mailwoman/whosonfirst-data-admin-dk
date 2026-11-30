@@ -27,6 +27,12 @@
     "lbl:bbox":"10.15108,56.29176,10.19108,56.33176",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8092974592377: \"e630c6cc-e37c-4bab-b217-dfe06f471de7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2614507
+        "gn:id":2614507,
+        "ovtr:id":"e630c6cc-e37c-4bab-b217-dfe06f471de7"
     },
     "wof:country":"DK",
     "wof:geomhash":"32f2c73765bb9306c460d2c2a7d2d345",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276416253,
-    "wof:lastmodified":1566721659,
+    "wof:lastmodified":1796066469,
     "wof:name":"Roved",
     "wof:parent_id":1159297745,
     "wof:placetype":"locality",

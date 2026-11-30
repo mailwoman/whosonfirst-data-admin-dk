@@ -27,6 +27,12 @@
     "lbl:bbox":"10.72478,55.05459,10.76478,55.09459",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8547731769887: \"45bafa88-8737-4b37-a8da-365e9e10542b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2610102
+        "gn:id":2610102,
+        "ovtr:id":"45bafa88-8737-4b37-a8da-365e9e10542b"
     },
     "wof:country":"DK",
     "wof:geomhash":"7fb9f49e81db22637a42276a2b43df07",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259357019,
-    "wof:lastmodified":1566722312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vaengemose",
     "wof:parent_id":1394014043,
     "wof:placetype":"locality",

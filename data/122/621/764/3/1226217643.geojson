@@ -27,6 +27,12 @@
     "lbl:bbox":"10.40575,57.44737,10.44575,57.48737",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8209288535267: \"6d6fa720-2828-4368-891b-73d7ccd2c5f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2618094
+        "gn:id":2618094,
+        "ovtr:id":"6d6fa720-2828-4368-891b-73d7ccd2c5f2"
     },
     "wof:country":"DK",
     "wof:geomhash":"eddad3f9fbc0c20724c3a407c3fd7d40",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226217643,
-    "wof:lastmodified":1566722334,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kvisselbraending",
     "wof:parent_id":1394014001,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"10.15496,55.3584,10.19496,55.3984",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8824254938020: \"2c48fa74-9d02-4fb8-8bc4-c38769f9281c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2617129
+        "gn:id":2617129,
+        "ovtr:id":"2c48fa74-9d02-4fb8-8bc4-c38769f9281c"
     },
     "wof:country":"DK",
     "wof:geomhash":"8c2d09de68445acc084efff67c49458a",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276403851,
-    "wof:lastmodified":1566721656,
+    "wof:lastmodified":1796066469,
     "wof:name":"Magtenbolle",
     "wof:parent_id":1394014071,
     "wof:placetype":"locality",

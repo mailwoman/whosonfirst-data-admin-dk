@@ -27,6 +27,12 @@
     "lbl:bbox":"8.59557,56.76953,8.63557,56.80953",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492578847634: \"596a67f7-0984-40b8-922a-3299091e03a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611814
+        "gn:id":2611814,
+        "ovtr:id":"596a67f7-0984-40b8-922a-3299091e03a5"
     },
     "wof:country":"DK",
     "wof:geomhash":"37e9005cba9c4b73cf6bdb1b966df6e8",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226725045,
-    "wof:lastmodified":1566722327,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taebring",
     "wof:parent_id":1394014007,
     "wof:placetype":"locality",

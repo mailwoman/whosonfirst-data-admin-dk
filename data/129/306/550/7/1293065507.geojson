@@ -27,6 +27,12 @@
     "lbl:bbox":"10.58767,55.32495,10.62767,55.36495",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220013706694: \"8cd2ce21-dd26-4b29-8dda-a357316480c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2614537
+        "gn:id":2614537,
+        "ovtr:id":"8cd2ce21-dd26-4b29-8dda-a357316480c4"
     },
     "wof:country":"DK",
     "wof:geomhash":"d77ae5ead1df16455df7a5118ea9a4e5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293065507,
-    "wof:lastmodified":1566721589,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ronninge",
     "wof:parent_id":1159297755,
     "wof:placetype":"locality",

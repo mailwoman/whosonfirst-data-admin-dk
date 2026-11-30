@@ -27,6 +27,12 @@
     "lbl:bbox":"8.64069,55.8607,8.68069,55.9007",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765846929365: \"a0064ca5-64db-480c-b6b6-66745c88155f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2621010
+        "gn:id":2621010,
+        "ovtr:id":"a0064ca5-64db-480c-b6b6-66745c88155f"
     },
     "wof:country":"DK",
     "wof:geomhash":"cc500526249cec59066297877f131935",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243138307,
-    "wof:lastmodified":1566722271,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gundesbol",
     "wof:parent_id":1394014019,
     "wof:placetype":"locality",

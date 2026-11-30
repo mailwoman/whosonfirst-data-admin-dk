@@ -27,6 +27,12 @@
     "lbl:bbox":"8.52676,55.96523,8.56676,56.00523",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8016715116471: \"1f05a56c-2873-4448-9ff3-cea9beee96d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2623759
+        "gn:id":2623759,
+        "ovtr:id":"1f05a56c-2873-4448-9ff3-cea9beee96d3"
     },
     "wof:country":"DK",
     "wof:geomhash":"d42372a136847066fb82665e8f76a00f",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1326696595,
-    "wof:lastmodified":1566721473,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bolling",
     "wof:parent_id":1394014019,
     "wof:placetype":"locality",

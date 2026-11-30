@@ -27,6 +27,12 @@
     "lbl:bbox":"9.58957,57.03767,9.62957,57.07767",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8610074590752: \"ba51e1c3-d2f6-4676-8e75-5ce8590be5c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -78,7 +84,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615585
+        "gn:id":2615585,
+        "ovtr:id":"ba51e1c3-d2f6-4676-8e75-5ce8590be5c5"
     },
     "wof:country":"DK",
     "wof:geomhash":"895f0a5824d9b5911a5d782009282ed9",
@@ -92,7 +99,7 @@
         }
     ],
     "wof:id":1225820595,
-    "wof:lastmodified":1566722370,
+    "wof:lastmodified":1796066469,
     "wof:name":"Osterby",
     "wof:parent_id":1394014003,
     "wof:placetype":"locality",

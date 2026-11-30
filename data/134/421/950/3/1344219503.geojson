@@ -27,6 +27,12 @@
     "lbl:bbox":"9.62983,56.79288,9.66983,56.83288",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8195946207360: \"0d772852-f528-47e9-ae8e-288786db362f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612939
+        "gn:id":2612939,
+        "ovtr:id":"0d772852-f528-47e9-ae8e-288786db362f"
     },
     "wof:country":"DK",
     "wof:geomhash":"d6067d670547663ce3c98933d7545e96",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1344219503,
-    "wof:lastmodified":1566721536,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sonderup",
     "wof:parent_id":1394014079,
     "wof:placetype":"locality",

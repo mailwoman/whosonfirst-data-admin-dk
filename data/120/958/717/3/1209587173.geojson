@@ -27,6 +27,12 @@
     "lbl:bbox":"12.3663,55.92581,12.4063,55.96581",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8337938557938: \"aca0da7d-a086-4d75-9c6e-4ce0421c3686\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2621152
+        "gn:id":2621152,
+        "ovtr:id":"aca0da7d-a086-4d75-9c6e-4ce0421c3686"
     },
     "wof:country":"DK",
     "wof:geomhash":"a435169770a5d235437ab5cb3bbc7c22",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209587173,
-    "wof:lastmodified":1566721698,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gronholt",
     "wof:parent_id":1394014147,
     "wof:placetype":"locality",

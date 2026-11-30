@@ -27,6 +27,12 @@
     "lbl:bbox":"11.95471,54.85982,11.99471,54.89982",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8141247120395: \"d362a571-8afc-4407-94b2-ed52ae22c3fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2617720
+        "gn:id":2617720,
+        "ovtr:id":"d362a571-8afc-4407-94b2-ed52ae22c3fe"
     },
     "wof:country":"DK",
     "wof:geomhash":"9f2f1d7f455fe702525de228a834fc7f",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243519279,
-    "wof:lastmodified":1566722284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lillebraende",
     "wof:parent_id":1159297737,
     "wof:placetype":"locality",

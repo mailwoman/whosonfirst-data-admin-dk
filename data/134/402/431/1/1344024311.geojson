@@ -27,6 +27,12 @@
     "lbl:bbox":"8.37569,56.035,8.41569,56.075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8884953636286: \"1878cd52-003c-4deb-aea9-99d8a9159cb6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2619927
+        "gn:id":2619927,
+        "ovtr:id":"1878cd52-003c-4deb-aea9-99d8a9159cb6"
     },
     "wof:country":"DK",
     "wof:geomhash":"f517f3c6a156726d5aea07eea1d18f8f",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1344024311,
-    "wof:lastmodified":1566721538,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hojmark",
     "wof:parent_id":1394014019,
     "wof:placetype":"locality",

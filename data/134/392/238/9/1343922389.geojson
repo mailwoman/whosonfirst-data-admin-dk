@@ -27,6 +27,12 @@
     "lbl:bbox":"9.34531,55.49548,9.38531,55.53548",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8967213083074: \"ef74e535-d51b-4878-a5d1-61e8f9f850b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2619916
+        "gn:id":2619916,
+        "ovtr:id":"ef74e535-d51b-4878-a5d1-61e8f9f850b0"
     },
     "wof:country":"DK",
     "wof:geomhash":"6b5501967a2cf91fb7d7554ad29b55e5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343922389,
-    "wof:lastmodified":1566721530,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hojrup",
     "wof:parent_id":1394014045,
     "wof:placetype":"locality",

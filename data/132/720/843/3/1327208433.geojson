@@ -27,6 +27,12 @@
     "lbl:bbox":"11.86913,54.70282,11.90913,54.74282",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8235123391909: \"2cf247b8-6539-4885-9515-7b4a0357995e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2620702
+        "gn:id":2620702,
+        "ovtr:id":"2cf247b8-6539-4885-9515-7b4a0357995e"
     },
     "wof:country":"DK",
     "wof:geomhash":"fe100ce677726896f30df4e4c393117b",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1327208433,
-    "wof:lastmodified":1566721505,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasselo By",
     "wof:parent_id":1159297737,
     "wof:placetype":"locality",

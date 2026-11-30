@@ -27,6 +27,12 @@
     "lbl:bbox":"9.69711,56.28551,9.73711,56.32551",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155417805218: \"11e1b372-b0fd-4a4e-919c-baf82b221713\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2610510
+        "gn:id":2610510,
+        "ovtr:id":"11e1b372-b0fd-4a4e-919c-baf82b221713"
     },
     "wof:country":"DK",
     "wof:geomhash":"7f0eaa9ba9ee8a59178f5d7aee3a56b2",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242744229,
-    "wof:lastmodified":1566722254,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verjerslev",
     "wof:parent_id":1159297745,
     "wof:placetype":"locality",

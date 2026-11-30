@@ -27,6 +27,12 @@
     "lbl:bbox":"10.77616,54.93738,10.81616,54.97738",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8503103020342: \"41929dbb-faed-41d8-a5af-970be06282e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611150
+        "gn:id":2611150,
+        "ovtr:id":"41929dbb-faed-41d8-a5af-970be06282e6"
     },
     "wof:country":"DK",
     "wof:geomhash":"1e3d70c6ecccd18498fdef50f9b9c1de",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226620223,
-    "wof:lastmodified":1566722365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tullebolle",
     "wof:parent_id":1394013991,
     "wof:placetype":"locality",

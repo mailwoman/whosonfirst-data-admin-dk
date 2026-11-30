@@ -27,6 +27,12 @@
     "lbl:bbox":"10.48939,56.10994,10.52939,56.14994",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8034960780710: \"73a89214-6f5c-47aa-b8f7-4acfca2a7d85\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612508
+        "gn:id":2612508,
+        "ovtr:id":"73a89214-6f5c-47aa-b8f7-4acfca2a7d85"
     },
     "wof:country":"DK",
     "wof:geomhash":"e833554898d0f3808aa75a79c7cc8674",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243239371,
-    "wof:lastmodified":1566722267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stodov",
     "wof:parent_id":1394014081,
     "wof:placetype":"locality",

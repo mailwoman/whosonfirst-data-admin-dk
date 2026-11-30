@@ -27,6 +27,12 @@
     "lbl:bbox":"8.44996,55.6403,8.48996,55.6803",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8616439151972: \"524de146-491d-4297-a3ec-7b36dfced775\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611689
+        "gn:id":2611689,
+        "ovtr:id":"524de146-491d-4297-a3ec-7b36dfced775"
     },
     "wof:country":"DK",
     "wof:geomhash":"1210e5c2021793ead5cee5d60537cff6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243418649,
-    "wof:lastmodified":1566722266,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tinghoj",
     "wof:parent_id":1394014031,
     "wof:placetype":"locality",

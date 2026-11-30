@@ -27,6 +27,12 @@
     "lbl:bbox":"9.57044,56.91885,9.61044,56.95885",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8268998553432: \"c2fede65-11e2-44fb-ba10-1ce4439bf70d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2623013
+        "gn:id":2623013,
+        "ovtr:id":"c2fede65-11e2-44fb-ba10-1ce4439bf70d"
     },
     "wof:country":"DK",
     "wof:geomhash":"f56134e2461addc9230a146aef5f91f2",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226204923,
-    "wof:lastmodified":1566722339,
+    "wof:lastmodified":1796066469,
     "wof:name":"Djorup",
     "wof:parent_id":1159297743,
     "wof:placetype":"locality",

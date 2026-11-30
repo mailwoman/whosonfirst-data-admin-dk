@@ -27,6 +27,12 @@
     "lbl:bbox":"9.59681,55.27007,9.63681,55.31007",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8658304957483: \"fec13932-0868-41d5-8db2-31f4b93a3aaa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2623977
+        "gn:id":2623977,
+        "ovtr:id":"fec13932-0868-41d5-8db2-31f4b93a3aaa"
     },
     "wof:country":"DK",
     "wof:geomhash":"89de195c794d50563a6a9763a60d22db",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226201385,
-    "wof:lastmodified":1566722338,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baek",
     "wof:parent_id":1159297747,
     "wof:placetype":"locality",

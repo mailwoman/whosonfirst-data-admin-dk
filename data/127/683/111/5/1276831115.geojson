@@ -27,6 +27,12 @@
     "lbl:bbox":"11.54758,55.46929,11.58758,55.50929",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8334270661373: \"8187b2bc-3b0c-4d71-bedb-22dd526eecd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2622976
+        "gn:id":2622976,
+        "ovtr:id":"8187b2bc-3b0c-4d71-bedb-22dd526eecd2"
     },
     "wof:country":"DK",
     "wof:geomhash":"3b54a01194a5bbdafa56fc1f9faf1553",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276831115,
-    "wof:lastmodified":1566721663,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dojringe",
     "wof:parent_id":1394014099,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"8.4145,55.57921,8.4545,55.61921",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8665703588573: \"c10b3f98-3efe-497f-a80b-22c9aebbd7c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611563
+        "gn:id":2611563,
+        "ovtr:id":"c10b3f98-3efe-497f-a80b-22c9aebbd7c4"
     },
     "wof:country":"DK",
     "wof:geomhash":"42de84c80e0331cab8dae734c6294ec2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226003605,
-    "wof:lastmodified":1566722367,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toftnaes",
     "wof:parent_id":1394014031,
     "wof:placetype":"locality",

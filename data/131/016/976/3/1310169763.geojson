@@ -27,6 +27,12 @@
     "lbl:bbox":"8.86943,55.39614,8.90943,55.43614",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525119815278: \"99c8c523-be53-44ba-b4c9-0528542bf310\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -100,7 +106,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611602
+        "gn:id":2611602,
+        "ovtr:id":"99c8c523-be53-44ba-b4c9-0528542bf310"
     },
     "wof:country":"DK",
     "wof:geomhash":"789d1a159dbf28a47e235a1738c26387",
@@ -115,7 +122,7 @@
         }
     ],
     "wof:id":1310169763,
-    "wof:lastmodified":1636497509,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tobol",
     "wof:parent_id":1159297751,
     "wof:placetype":"locality",

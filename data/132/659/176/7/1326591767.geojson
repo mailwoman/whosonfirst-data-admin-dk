@@ -27,6 +27,12 @@
     "lbl:bbox":"11.40682,55.21919,11.44682,55.25919",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8126569070631: \"5d735d6f-3b89-4d49-9735-56b9636ac11a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2623779
+        "gn:id":2623779,
+        "ovtr:id":"5d735d6f-3b89-4d49-9735-56b9636ac11a"
     },
     "wof:country":"DK",
     "wof:geomhash":"ffcfd89a48a57eabd2d238305de275d2",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326591767,
-    "wof:lastmodified":1566721478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bogelunde",
     "wof:parent_id":1394013981,
     "wof:placetype":"locality",

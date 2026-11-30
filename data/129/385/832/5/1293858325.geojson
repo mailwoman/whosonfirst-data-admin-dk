@@ -27,6 +27,12 @@
     "lbl:bbox":"11.88758,54.67932,11.92758,54.71932",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8766161855956: \"82bd76e8-563c-4a5c-b4a7-6ea9aa094d73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615066
+        "gn:id":2615066,
+        "ovtr:id":"82bd76e8-563c-4a5c-b4a7-6ea9aa094d73"
     },
     "wof:country":"DK",
     "wof:geomhash":"4ad6f7115664de325437af07dfe17bc7",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293858325,
-    "wof:lastmodified":1566721597,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rabjerg",
     "wof:parent_id":1159297737,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"10.49653,55.20463,10.53653,55.24463",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8002658404747: \"8de88138-14cd-4c4a-83e4-348c9bf49ba3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -118,7 +124,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2617426
+        "gn:id":2617426,
+        "ovtr:id":"8de88138-14cd-4c4a-83e4-348c9bf49ba3"
     },
     "wof:country":"DK",
     "wof:geomhash":"605abdfa6b044ad643fc17791298f311",
@@ -133,7 +140,7 @@
         }
     ],
     "wof:id":1343720941,
-    "wof:lastmodified":1566721549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lorup",
     "wof:parent_id":1394014055,
     "wof:placetype":"locality",

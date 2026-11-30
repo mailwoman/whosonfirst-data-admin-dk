@@ -27,6 +27,12 @@
     "lbl:bbox":"11.24597,54.75802,11.28597,54.79802",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8701469649782: \"fbaf114e-b24b-4657-8047-0d6c144a56e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613684
+        "gn:id":2613684,
+        "ovtr:id":"fbaf114e-b24b-4657-8047-0d6c144a56e1"
     },
     "wof:country":"DK",
     "wof:geomhash":"57a0a0798dd63f3a759787e49f77a926",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226216985,
-    "wof:lastmodified":1566722336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skodsebolle",
     "wof:parent_id":1394013983,
     "wof:placetype":"locality",

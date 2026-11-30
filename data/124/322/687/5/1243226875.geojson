@@ -27,6 +27,12 @@
     "lbl:bbox":"10.21859,56.33369,10.25859,56.37369",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8426860027869: \"f0912bc3-08d5-425e-8573-c65728162986\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613193
+        "gn:id":2613193,
+        "ovtr:id":"f0912bc3-08d5-425e-8573-c65728162986"
     },
     "wof:country":"DK",
     "wof:geomhash":"89e0be0c8fd83ccdb077862b17402247",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243226875,
-    "wof:lastmodified":1566722275,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soby",
     "wof:parent_id":1394014081,
     "wof:placetype":"locality",

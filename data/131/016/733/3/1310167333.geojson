@@ -27,6 +27,12 @@
     "lbl:bbox":"11.42683,55.59098,11.46683,55.63098",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8171446859856: \"cd6da2b0-a253-4030-b4cd-eca743b7b835\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612903
+        "gn:id":2612903,
+        "ovtr:id":"cd6da2b0-a253-4030-b4cd-eca743b7b835"
     },
     "wof:country":"DK",
     "wof:geomhash":"f6b117c0d2a410231be03ab44482e22f",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1310167333,
-    "wof:lastmodified":1566721763,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sorninge",
     "wof:parent_id":1159297717,
     "wof:placetype":"locality",

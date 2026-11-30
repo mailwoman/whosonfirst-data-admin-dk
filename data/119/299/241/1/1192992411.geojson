@@ -27,6 +27,12 @@
     "lbl:bbox":"8.89993,55.09707,8.93993,55.13707",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8129042674759: \"2598620f-6c20-4eef-9e44-da71972c9ac9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2618699
+        "gn:id":2618699,
+        "ovtr:id":"2598620f-6c20-4eef-9e44-da71972c9ac9"
     },
     "wof:country":"DK",
     "wof:geomhash":"e83e1c5becc825ee8c0a603158547128",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1192992411,
-    "wof:lastmodified":1566721722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klojing",
     "wof:parent_id":1394014091,
     "wof:placetype":"locality",

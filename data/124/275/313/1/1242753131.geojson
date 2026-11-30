@@ -27,6 +27,12 @@
     "lbl:bbox":"10.06268,57.40679,10.10268,57.44679",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757727325419: \"6385e3a2-2ce7-4112-ba8b-6e386af0e708\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2617428
+        "gn:id":2617428,
+        "ovtr:id":"6385e3a2-2ce7-4112-ba8b-6e386af0e708"
     },
     "wof:country":"DK",
     "wof:geomhash":"7e2de7356536c1f2613e64f5f4265aed",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1242753131,
-    "wof:lastmodified":1566722257,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lorslev",
     "wof:parent_id":1394014153,
     "wof:placetype":"locality",

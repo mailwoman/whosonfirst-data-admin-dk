@@ -27,6 +27,12 @@
     "lbl:bbox":"12.33559,56.07557,12.37559,56.11557",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8334792353978: \"9bfe7700-34f8-4264-82cb-feb5c4b52cdf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2622189
+        "gn:id":2622189,
+        "ovtr:id":"9bfe7700-34f8-4264-82cb-feb5c4b52cdf"
     },
     "wof:country":"DK",
     "wof:geomhash":"22fcec6815c4a89d9a19e1c4a8773f98",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259346383,
-    "wof:lastmodified":1566722318,
+    "wof:lastmodified":1796066469,
     "wof:name":"Firhoj",
     "wof:parent_id":1394014111,
     "wof:placetype":"locality",

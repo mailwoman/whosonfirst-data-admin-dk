@@ -27,6 +27,12 @@
     "lbl:bbox":"10.33245,57.3653,10.37245,57.4053",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8850287539756: \"f2906aa7-d2b0-4ee2-a6d2-04d38c1f9f53\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612642
+        "gn:id":2612642,
+        "ovtr:id":"f2906aa7-d2b0-4ee2-a6d2-04d38c1f9f53"
     },
     "wof:country":"DK",
     "wof:geomhash":"4766731e2130dcda42a4147d6c6da234",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226715511,
-    "wof:lastmodified":1566722354,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stenhoj",
     "wof:parent_id":1394014153,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"11.25855,54.75906,11.29855,54.79906",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8796222794575: \"6560b67b-42ea-4ea2-8cc0-2e1dda80125f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616023
+        "gn:id":2616023,
+        "ovtr:id":"6560b67b-42ea-4ea2-8cc0-2e1dda80125f"
     },
     "wof:country":"DK",
     "wof:geomhash":"2e9d911b8243bc69007e704550aa8080",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293162661,
-    "wof:lastmodified":1566721610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nybolle",
     "wof:parent_id":1394013983,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"11.34667,55.01333,11.38667,55.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8499885410921: \"248de052-d9af-420e-a282-cf38f850a869\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2610586
+        "gn:id":2610586,
+        "ovtr:id":"248de052-d9af-420e-a282-cf38f850a869"
     },
     "wof:country":"DK",
     "wof:geomhash":"d022a7c8b00781d39cf377f809a11384",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209680633,
-    "wof:lastmodified":1566721692,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vejro",
     "wof:parent_id":1394013983,
     "wof:placetype":"locality",

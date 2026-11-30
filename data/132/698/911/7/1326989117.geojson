@@ -27,6 +27,12 @@
     "lbl:bbox":"10.17013,55.36962,10.21013,55.40962",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8640591252877: \"e782f02f-8534-4412-9153-aeed547f3d72\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2613908
+        "gn:id":2613908,
+        "ovtr:id":"e782f02f-8534-4412-9153-aeed547f3d72"
     },
     "wof:country":"DK",
     "wof:geomhash":"eb2a6b8b5dd023fd20745dd82c3b3b0e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326989117,
-    "wof:lastmodified":1566721497,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skallebolle",
     "wof:parent_id":1394014071,
     "wof:placetype":"locality",

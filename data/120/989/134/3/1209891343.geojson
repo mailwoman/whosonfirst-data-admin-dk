@@ -27,6 +27,12 @@
     "lbl:bbox":"9.19105,56.77978,9.23105,56.81978",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8262560639855: \"7aea47ec-53dd-4df9-9091-20ede4a95478\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2616632
+        "gn:id":2616632,
+        "ovtr:id":"7aea47ec-53dd-4df9-9091-20ede4a95478"
     },
     "wof:country":"DK",
     "wof:geomhash":"7a6aa010de178c1a745c916bd30fc2a9",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209891343,
-    "wof:lastmodified":1566721706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Myrhoj",
     "wof:parent_id":1159297741,
     "wof:placetype":"locality",

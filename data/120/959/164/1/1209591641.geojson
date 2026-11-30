@@ -27,6 +27,12 @@
     "lbl:bbox":"9.58524,56.55557,9.62524,56.59557",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8783682710863: \"8e8695fb-cb1d-4f10-a095-f539befdc4ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2619691
+        "gn:id":2619691,
+        "ovtr:id":"8e8695fb-cb1d-4f10-a095-f539befdc4ba"
     },
     "wof:country":"DK",
     "wof:geomhash":"f655aff3b5267c6330bd694d391eff69",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209591641,
-    "wof:lastmodified":1566721695,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haerup",
     "wof:parent_id":1394014051,
     "wof:placetype":"locality",

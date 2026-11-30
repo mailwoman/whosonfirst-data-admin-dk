@@ -27,6 +27,12 @@
     "lbl:bbox":"11.55517,55.69059,11.59517,55.73059",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8007927246509: \"140dc384-ec60-4a18-ba6c-b9df3f68cc6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2611190
+        "gn:id":2611190,
+        "ovtr:id":"140dc384-ec60-4a18-ba6c-b9df3f68cc6f"
     },
     "wof:country":"DK",
     "wof:geomhash":"f399df9ed5358dd22ff50ea4c0ac5f6c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1327295695,
-    "wof:lastmodified":1566721502,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tronninge",
     "wof:parent_id":1159297717,
     "wof:placetype":"locality",

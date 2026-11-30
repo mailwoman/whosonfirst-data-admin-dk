@@ -27,6 +27,12 @@
     "lbl:bbox":"8.4041,56.09414,8.4441,56.13414",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8447091444240: \"806be223-50eb-4965-978e-991a6f0f7457\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615731
+        "gn:id":2615731,
+        "ovtr:id":"806be223-50eb-4965-978e-991a6f0f7457"
     },
     "wof:country":"DK",
     "wof:geomhash":"25f90e9b45d3e526902bc405fc2b3559",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226020691,
-    "wof:lastmodified":1566722341,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olstrup",
     "wof:parent_id":1394014019,
     "wof:placetype":"locality",

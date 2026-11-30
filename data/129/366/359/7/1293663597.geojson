@@ -27,6 +27,12 @@
     "lbl:bbox":"11.48937,54.70668,11.52937,54.74668",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8627190975885: \"98b5a339-aa20-4d26-b69e-96ed06c21dfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2618180
+        "gn:id":2618180,
+        "ovtr:id":"98b5a339-aa20-4d26-b69e-96ed06c21dfe"
     },
     "wof:country":"DK",
     "wof:geomhash":"2a5d32f37afac301bb407d5960ccc70c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293663597,
-    "wof:lastmodified":1566721600,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kronge",
     "wof:parent_id":1394013983,
     "wof:placetype":"locality",

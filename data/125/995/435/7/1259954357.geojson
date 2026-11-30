@@ -27,6 +27,12 @@
     "lbl:bbox":"11.58925,55.60768,11.62925,55.64768",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8139149557272: \"0c00974a-4f0c-4626-aac3-d7554c65b7fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612953
+        "gn:id":2612953,
+        "ovtr:id":"0c00974a-4f0c-4626-aac3-d7554c65b7fb"
     },
     "wof:country":"DK",
     "wof:geomhash":"df5864cd0435d1562deca6b092b5f245",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259954357,
-    "wof:lastmodified":1566722311,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sondersted",
     "wof:parent_id":1159297717,
     "wof:placetype":"locality",

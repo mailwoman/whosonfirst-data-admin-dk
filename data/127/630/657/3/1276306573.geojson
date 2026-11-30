@@ -27,6 +27,12 @@
     "lbl:bbox":"10.29489,55.16112,10.33489,55.20112",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8294398088053: \"2a28aba0-d169-4738-b3af-31184884cae0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2615535
+        "gn:id":2615535,
+        "ovtr:id":"2a28aba0-d169-4738-b3af-31184884cae0"
     },
     "wof:country":"DK",
     "wof:geomhash":"3dd3eceb038e0280eac1a91b7ca01171",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276306573,
-    "wof:lastmodified":1566721667,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oster Haesinge",
     "wof:parent_id":1394014055,
     "wof:placetype":"locality",

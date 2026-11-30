@@ -27,6 +27,12 @@
     "lbl:bbox":"9.00684,55.01878,9.04684,55.05878",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8643684668955: \"e2e60928-4e72-455c-903d-eb91599247c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2624773
+        "gn:id":2624773,
+        "ovtr:id":"e2e60928-4e72-455c-903d-eb91599247c2"
     },
     "wof:country":"DK",
     "wof:geomhash":"f82e9cf8cd36c69a680c46e82778b72e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343419943,
-    "wof:lastmodified":1566721523,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alslev Kro",
     "wof:parent_id":1394014091,
     "wof:placetype":"locality",

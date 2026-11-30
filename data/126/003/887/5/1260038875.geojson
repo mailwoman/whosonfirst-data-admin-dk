@@ -27,6 +27,12 @@
     "lbl:bbox":"10.53,54.98,10.57,55.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8782135153214: \"aa37dc20-b554-40f5-85ab-d0dd27b48cfb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2610007
+        "gn:id":2610007,
+        "ovtr:id":"aa37dc20-b554-40f5-85ab-d0dd27b48cfb"
     },
     "wof:country":"DK",
     "wof:geomhash":"ab1eef97e3d3221c69798519752467d8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260038875,
-    "wof:lastmodified":1566721737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vornaes",
     "wof:parent_id":1394014043,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"12.23,55.99667,12.27,56.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8900163899910: \"c8974589-6d02-4049-8096-d314583b4cf0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2618985
+        "gn:id":2618985,
+        "ovtr:id":"c8974589-6d02-4049-8096-d314583b4cf0"
     },
     "wof:country":"DK",
     "wof:geomhash":"67b3256e8fc68441fc59d3219390007e",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276202471,
-    "wof:lastmodified":1566721630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaederup",
     "wof:parent_id":1394014111,
     "wof:placetype":"locality",

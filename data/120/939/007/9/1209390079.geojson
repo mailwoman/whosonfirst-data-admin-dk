@@ -27,6 +27,12 @@
     "lbl:bbox":"9.70965,57.23986,9.74965,57.27986",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8474922921615: \"1670e09c-ff05-4730-bba3-70816de49344\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2612979
+        "gn:id":2612979,
+        "ovtr:id":"1670e09c-ff05-4730-bba3-70816de49344"
     },
     "wof:country":"DK",
     "wof:geomhash":"df55de6a98a8e0446f9b4ebed0356df8",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209390079,
-    "wof:lastmodified":1566721674,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sonder Saltum",
     "wof:parent_id":1394014003,
     "wof:placetype":"locality",

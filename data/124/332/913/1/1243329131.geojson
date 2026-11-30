@@ -27,6 +27,12 @@
     "lbl:bbox":"9.34491,56.69193,9.38491,56.73193",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8654519101506: \"1ac6e68d-5636-4f5a-97af-55bd1c510288\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2610481
+        "gn:id":2610481,
+        "ovtr:id":"1ac6e68d-5636-4f5a-97af-55bd1c510288"
     },
     "wof:country":"DK",
     "wof:geomhash":"ef8d285bf28035f56bed2021ce8b9e80",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243329131,
-    "wof:lastmodified":1566722282,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vester Bolle",
     "wof:parent_id":1159297741,
     "wof:placetype":"locality",
